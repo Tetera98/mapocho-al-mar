@@ -1,0 +1,55 @@
+# Mapocho al Mar
+
+Observatorio ciudadano en 3D del derrame de la mina Los Bronces (Chile, 2026): del globo terráqueo a la cuenca, y del Mapocho al Pacífico, comuna por comuna y día a día.
+
+**Ver el mapa:** https://tetera98.github.io/mapocho-al-mar/
+
+Creado por [José Miguel Aránguiz Cádiz](https://github.com/Tetera98), a título personal. No es una fuente oficial ni reemplaza los avisos de las autoridades de salud.
+
+## Qué muestra
+
+- 61 comunas de tres regiones: 21 con vínculo con el agua del derrame, 11 por vigilar y 29 cubiertas solo por la alerta sanitaria y la emergencia agrícola de la Región Metropolitana.
+- Ríos, canales de riego, bocatomas y origen del agua potable.
+- Línea de tiempo del 25 de noviembre de 2026 al 7 de enero de 2027.
+- El mar, separando medición, simulación y escenario.
+
+Un vínculo no significa que el agua de la llave esté contaminada. Los análisis publicados cumplen la norma chilena.
+
+## Qué es dato y qué no
+
+| Elemento | Tipo |
+|---|---|
+| Barras de manganeso | Medición diaria publicada. Desde el 23 de diciembre, en otro punto del río |
+| Color del río en el tiempo | Estimación: medición en Los Almendros trasladada aguas abajo |
+| Mar hasta el 23 de diciembre | Simulación de mapocho_sim (mediana de 100 corridas) |
+| Mar desde el 23 de diciembre | Escenario propio con la deriva promedio del mes anterior |
+| Comunas por vigilar | Cruce propio, sin mediciones que confirmen un daño |
+
+Datos al 27 de diciembre de 2026. El mapa no se actualiza solo.
+
+## Archivos
+
+- `index.html`, `mapa.js`, `textos.js`: la página. Todos los textos, en español e inglés, están en `textos.js`.
+- `region.json`: comunas, ríos, canales, bocatomas, costa y mar.
+- `relieve.json`: alturas divididas por 5. `mundo.json`: países y Chile.
+- `herramientas/`: programas con que se armaron los datos, como referencia. Requieren descargar antes las fuentes y ajustar las rutas.
+
+Para verlo en tu computador: `python3 -m http.server` en esta carpeta y abre `http://localhost:8000`.
+
+## Fuentes y licencias
+
+- Simulación marina, canales y trazado de ríos: [mapocho_sim](https://github.com/miguelcarcamov/mapocho_sim), de M. Cárcamo, M. Villalobos y J. Álvarez (USACH), GPL-3.0-or-later. Canales originales: Comisión Nacional de Riego.
+- Ríos: © colaboradores de OpenStreetMap, [ODbL](https://www.openstreetmap.org/copyright).
+- Relieve y ríos menores: [mapochoverde-web](https://github.com/vaiciant/mapochoverde-web) y [visor-cuenca-maipo](https://github.com/fmirandaa68/visor-cuenca-maipo), a partir de Terrain Tiles (Mapzen, AWS); el resto, UIT-R P.1511.
+- Comunas: Biblioteca del Congreso Nacional, vía [chile-geojson](https://github.com/caracena/chile-geojson). Costa: GSHHG. Países: Natural Earth.
+- Prensa y organismos: enlazados en el panel, en "Fuentes y límites".
+
+El código de este repositorio se publica bajo [GPL-3.0](LICENSE). Los datos conservan las condiciones de su fuente.
+
+## Correcciones
+
+Si encuentras un error, abre un *issue* con la fuente correcta.
+
+---
+
+**English:** 3D citizen observatory of the Los Bronces mine spill in Chile, from the Andes to the Pacific. It separates measurements, simulations and scenarios. The map itself is available in English. Not an official source.
