@@ -73,6 +73,10 @@ for i,c in enumerate(r['indicadores']):
     if c['estado'] not in 'PCL': err.append(f'indicador {i}: estado desconocido')
     if not c['fuente'].startswith('https://'): err.append(f'indicador {i}: falta fuente https')
     if any(re.search(r'[<>{}]',x) or not 10<=len(x)<=260 for x in c['titulo']+c['texto']): err.append(f'indicador {i}: texto vacío, muy largo o con símbolos no permitidos')
+zo=json.loads((R/'zonas.json').read_text('utf8'));noms={a['nombre'][0] for a in json.loads((R/'areas.json').read_text('utf8'))['areas']}
+for n in noms^set(zo): err.append(f'zonas.json y areas.json no calzan: {n}')
+for n,z in zo.items():
+    if any(len(r)<4 or not all(-72.5<x<-69.5 and -34.5<y<-32.5 for x,y in r) for k in 'gz' for r in z[k]): err.append(f'zona {n}: contorno inválido o fuera de la región')
 import hashlib
 for f in ('textos.js','extras.js','mapa.js'):
     if f'src="{f}?v={hashlib.sha256((R/f).read_bytes()).hexdigest()[:8]}"' not in (R/'index.html').read_text('utf8'): err.append(f'{f} cambió: corre herramientas/version.py')
