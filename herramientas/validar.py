@@ -1,4 +1,4 @@
-"""Revisa datos.json antes de publicar. Uso: python3 herramientas/validar.py [datos_anterior.json]
+"""Revisa datos.json y vacios.json antes de publicar. Uso: python3 herramientas/validar.py [datos_anterior.json]
 Termina con error si algo no calza. Con el archivo anterior, avisa además de todo dato ya publicado que cambió."""
 import json,re,sys
 from datetime import date,datetime,timedelta,timezone
@@ -32,6 +32,16 @@ if len(sys.argv)>1:
         for k,v in a[s].items():
             if d[s].get(k)!=v: avi.append(f'{s} {k}: cambió un dato publicado, {v} a {d[s].get(k)}')
     if len(d['eventos'])<len(a['eventos']): avi.append('hay menos eventos que antes')
+z=json.loads((R/'vacios.json').read_text('utf8'));dia(z['corte'],'vacios')
+for i,t in enumerate(z['textos']):
+    if t[0] not in 'PVMN': err.append(f'vacios {i}: estado desconocido {t[0]!r}')
+    if t[0] in 'PV' and len(t)<4: err.append(f'vacios {i}: un resultado publicado necesita fuente')
+    if len(t)>3 and not t[3].startswith('https://'): err.append(f'vacios {i}: fuente sin https')
+    for x in t[1:3]:
+        if not 15<=len(x)<=320 or re.search(r'[<>{}]',x): err.append(f'vacios {i}: texto vacío, muy largo o con símbolos no permitidos')
+for n,c in z['comunas'].items():
+    for k,i in c.items():
+        if not isinstance(i,int) or not 0<=i<len(z['textos']): err.append(f'vacios {n} {k}: no apunta a un texto')
 for x in avi: print('AVISO',x)
 for x in err: print('ERROR',x)
 print('corte',d['corte'],'·',len(d['los_almendros'])+len(d['san_enrique']),'mediciones ·',len(d['eventos']),'eventos');sys.exit(bool(err))

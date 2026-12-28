@@ -11,6 +11,7 @@ Creado por [José Miguel Aránguiz Cádiz](https://github.com/Tetera98), a títu
 - 61 comunas de tres regiones: 21 con vínculo con el agua del derrame, 11 por vigilar y 29 cubiertas solo por la alerta sanitaria y la emergencia agrícola de la Región Metropolitana.
 - Ríos, canales de riego, bocatomas y origen del agua potable.
 - Línea de tiempo del 25 de noviembre de 2026 al 7 de enero de 2027.
+- Qué falta medir: ocho tipos de medición en 32 comunas, con su fuente y una solicitud de transparencia lista para copiar.
 - El mar, separando medición, simulación y escenario.
 
 Un vínculo no significa que el agua de la llave esté contaminada. Los análisis publicados cumplen la norma chilena.
@@ -23,6 +24,7 @@ Un vínculo no significa que el agua de la llave esté contaminada. Los análisi
 | Color del río en el tiempo | Estimación: medición en Los Almendros trasladada aguas abajo |
 | Mar hasta el 23 de diciembre | Simulación de mapocho_sim (mediana de 100 corridas) |
 | Mar desde el 23 de diciembre | Escenario propio con la deriva promedio del mes anterior |
+| Qué falta medir | Revisión propia de fuentes públicas. «No encontré» no prueba que la medición no exista |
 | Comunas por vigilar | Cruce propio, sin mediciones que confirmen un daño |
 
 La fecha de corte está en `datos.json`. Cada actualización se propone en un *pull request* y el autor la aprueba antes de publicarla.
@@ -30,9 +32,10 @@ La fecha de corte está en `datos.json`. Cada actualización se propone en un *p
 ## Archivos
 
 - `index.html`, `mapa.js`, `textos.js`: la página. Todos los textos, en español e inglés, están en `textos.js`.
-- `datos.json`: fecha de corte, mediciones diarias y hechos, cada uno con su fuente. Es el único archivo que cambia en la actualización diaria.
+- `datos.json`: fecha de corte, mediciones diarias y hechos, cada uno con su fuente. Cambia en la actualización diaria.
+- `vacios.json`: qué resultados públicos hay por comuna. Estados: `P` publicado y posterior al 19 de diciembre, `V` publicado pero anterior, `M` tomado o informado sin detalle por comuna, `N` no se encontró. `textos` guarda cada estado con su explicación y fuente; `comunas` apunta a esa lista.
 - `region.json`: comunas, ríos, canales, bocatomas, costa y mar.
-- `relieve.json`: alturas divididas por 5. `mundo.json`: países y Chile.
+- `relieve.json`: alturas divididas por 5. `terreno.jpg`, `entorno.jpg` y `entorno.json`: imagen del relieve y contexto hasta el horizonte. `mundo.json`: países y Chile.
 - `herramientas/`: programas con que se armaron los datos, como referencia. Requieren descargar antes las fuentes y ajustar las rutas.
 
 Para verlo en tu computador: `python3 -m http.server` en esta carpeta y abre `http://localhost:8000`.
@@ -49,6 +52,7 @@ Para verlo en tu computador: `python3 -m http.server` en esta carpeta y abre `ht
 - Ríos: © colaboradores de OpenStreetMap, [ODbL](https://www.openstreetmap.org/copyright).
 - Relieve y ríos menores: [mapochoverde-web](https://github.com/vaiciant/mapochoverde-web) y [visor-cuenca-maipo](https://github.com/fmirandaa68/visor-cuenca-maipo), a partir de Terrain Tiles (Mapzen, AWS); el resto, UIT-R P.1511.
 - Comunas: Biblioteca del Congreso Nacional, vía [chile-geojson](https://github.com/caracena/chile-geojson). Costa: GSHHG. Países: Natural Earth. Relieve del globo: UIT-R P.1511. Motor 3D: [three.js r128](lib/LICENSE-three.txt) (MIT).
+- Calidad del agua: [Laboratorio Ambiental de la DGA](https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/), [Reporte Mapocho](https://www.gob.cl/reportemapocho/), ACHIPIA, PUCV y UPLA. Parte de la recopilación por punto viene de mapocho_sim.
 - Prensa y organismos: enlazados en el panel, en "Fuentes y límites".
 
 ## Derechos
