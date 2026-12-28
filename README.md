@@ -56,6 +56,7 @@ Para verlo en tu computador: `python3 -m http.server` en esta carpeta y abre `ht
 
 ## Enlaces directos
 
+- Mapa en 2D, sin necesidad de aceleración gráfica: `#plano`. Aparece solo cuando el equipo no puede abrir el 3D.
 - Una comuna: `#comuna=el-monte`. La historia guiada: `#historia`.
 
 ## Reportes ciudadanos

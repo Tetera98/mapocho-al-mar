@@ -84,6 +84,7 @@ input[type=checkbox]{width:20px;height:20px;flex:none;accent-color:var(--rio)}#e
 .lk{border:0;background:none;padding:6px 0;min-height:44px;text-align:left;font-weight:600;color:light-dark(#0b5cad,#8cc4ff);text-decoration:underline;text-underline-offset:3px;cursor:pointer}.ped{display:grid;gap:8px;justify-items:start}.ped textarea{width:100%;font:14px/1.45 inherit;font-family:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px;resize:vertical}
 .f{margin-top:12px}.f>span{display:block;font-size:14px;font-weight:600;margin-bottom:5px}
 html.facil aside,html.facil #tm,html.facil dialog{zoom:1.2}html.facil{--soft:var(--ink);--line:light-dark(#5b6b70,#8fa9b5)}html.facil #tm{--soft:#fff;--line:#8fa9b5}html.facil a{text-decoration-thickness:2px}html.facil *,html.facil *::before,html.facil *::after{animation:none!important;transition:none!important}html.facil dialog{width:min(460px,calc((100vw - 24px)/1.2));max-height:calc((100dvh - 24px)/1.2)}html.facil #labs .k1{font-size:13.5px}
+#dosd{margin-top:12px;padding:10px 13px;border-radius:12px;font-size:14.5px;background:light-dark(#e4eef2,#143247)}.dosd .f:has(#modo),.dosd #fx,.dosd #fa,.dosd label:has(#cap-flu),.dosd label:has(#cap-gir){display:none!important}
 #nov{border:1px solid var(--line);border-left:5px solid #ff5a3c;border-radius:14px;padding:13px 15px;margin-top:18px;font-size:15px}#nov b{font-weight:800}#nov p{margin-top:5px}
 .gr svg{display:block;width:100%;height:auto}.dl{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 #imp{display:none}@media print{@page{margin:16mm}html,body{height:auto;background:#fff}main,dialog{display:none!important}#imp{display:block;color:#111;font:11pt/1.4 Overpass,"Segoe UI",sans-serif}#imp h1{font-size:24pt}#imp h2{font-size:12.5pt;margin:12pt 0 3pt}#imp img{width:100%;max-height:62mm;object-fit:cover;border-radius:6pt;margin:8pt 0}#imp table{width:100%;border-collapse:collapse;margin-top:4pt}#imp td,#imp th{border-top:.6pt solid #999;padding:4pt 6pt 4pt 0;text-align:left;vertical-align:top;font-size:9.5pt}#imp tr{break-inside:avoid}#imp small{display:block;font-size:8pt;color:#444;overflow-wrap:anywhere}#imp a{color:#111}}
@@ -104,7 +105,7 @@ body.historia aside,body.historia #tm,body.historia #cams,body.historia #lec,bod
 <aside>
 <div id="lang"><button class="b" id="facil" aria-pressed="false"></button><span style="flex:1"></span><button class="b" data-l="0">Español</button><button class="b" data-l="1">English</button></div>
 <div id="busca"><label for="bq" id="bql"></label><input id="bq" type="search" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="bl2"><ul id="bl2" role="listbox" hidden></ul></div>
-<p id="marca" data-i="marca"></p><h1 data-i="h1"></h1><p class="lead" data-i="lead"></p>
+<p id="marca" data-i="marca"></p><h1 data-i="h1"></h1><p class="lead" data-i="lead"></p><p id="dosd" data-i="dosd" hidden></p>
 <section id="vacs" hidden aria-live="polite"><div id="vnum"></div><p id="vtx"></p><div id="mts"></div></section>
 <section><h2 id="legt"></h2><div id="leg"></div><p class="hint" data-i="hint"></p></section>
 <section><h2 id="comt" data-i="com"></h2><select id="com" aria-labelledby="comt"></select><div id="card" aria-live="polite"></div></section>
