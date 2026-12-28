@@ -34,6 +34,9 @@ La fecha de corte está en `datos.json`. Cada actualización se propone en un *p
 - `index.html`, `mapa.js`, `textos.js`: la página. Todos los textos, en español e inglés, están en `textos.js`.
 - `datos.json`: fecha de corte, mediciones diarias y hechos, cada uno con su fuente. Cambia en la actualización diaria.
 - `vacios.json`: qué resultados públicos hay por comuna. Estados: `P` publicado y posterior al 19 de diciembre, `V` publicado pero anterior, `M` tomado o informado sin detalle por comuna, `N` no se encontró. `textos` guarda cada estado con su explicación y fuente; `comunas` apunta a esa lista.
+- `extras.js`: buscador y ficha por comuna, historia guiada, antes y después, humedal, reloj de respuestas y reportes.
+- `compromisos.json`: pedidos y anuncios públicos. `P` pendiente, `C` cumplido en parte, `L` cumplido.
+- `reportes.json`: reportes ciudadanos ya revisados: `{"p": [longitud, latitud], "texto": ["español", "inglés"]}`.
 - `region.json`: comunas, ríos, canales, bocatomas, costa y mar.
 - `relieve.json`: alturas divididas por 5. `terreno.jpg`, `entorno.jpg` y `entorno.json`: imagen del relieve y contexto hasta el horizonte. `mundo.json`: países y Chile.
 - `herramientas/`: programas con que se armaron los datos, como referencia. Requieren descargar antes las fuentes y ajustar las rutas.
@@ -45,6 +48,14 @@ Para verlo en tu computador: `python3 -m http.server` en esta carpeta y abre `ht
 1. Agrega en `datos.json` la medición o el hecho, con fuente `https://`, y cambia `corte`.
 2. Revisa con `python3 herramientas/validar.py`. Los errores impiden publicar; los avisos piden confirmar.
 3. No reemplaces una medición publicada sin explicar por qué.
+
+## Enlaces directos
+
+- Una comuna: `#comuna=el-monte`. La historia guiada: `#historia`.
+
+## Reportes ciudadanos
+
+Llegan como *issues*, que son públicos. Antes de pasar uno a `reportes.json`, confirma lugar, fecha y contenido, y no publiques datos personales. Un reporte no prueba la causa de lo observado.
 
 ## Fuentes y licencias
 

@@ -1,4 +1,4 @@
-"""Revisa datos.json y vacios.json antes de publicar. Uso: python3 herramientas/validar.py [datos_anterior.json]
+"""Revisa datos.json, vacios.json, compromisos.json y reportes.json antes de publicar. Uso: python3 herramientas/validar.py [datos_anterior.json]
 Termina con error si algo no calza. Con el archivo anterior, avisa además de todo dato ya publicado que cambió."""
 import json,re,sys
 from datetime import date,datetime,timedelta,timezone
@@ -42,6 +42,15 @@ for i,t in enumerate(z['textos']):
 for n,c in z['comunas'].items():
     for k,i in c.items():
         if not isinstance(i,int) or not 0<=i<len(z['textos']): err.append(f'vacios {n} {k}: no apunta a un texto')
+k=json.loads((R/'compromisos.json').read_text('utf8'));dia(k['corte'],'compromisos')
+for i,c in enumerate(k['compromisos']):
+    dia(c['fecha'],f'compromiso {i}')
+    if c['estado'] not in 'PCL': err.append(f'compromiso {i}: estado desconocido')
+    if not c['fuente'].startswith('https://'): err.append(f'compromiso {i}: falta fuente https')
+    if any(re.search(r'[<>{}]',x) or not 10<=len(x)<=260 for x in c['titulo']+c['texto']): err.append(f'compromiso {i}: texto vacío, muy largo o con símbolos no permitidos')
+for i,c in enumerate(json.loads((R/'reportes.json').read_text('utf8'))['reportes']):
+    if not(len(c['p'])==2 and -73<c['p'][0]<-69 and -35<c['p'][1]<-32): err.append(f'reporte {i}: punto fuera del mapa')
+    if any(re.search(r'[<>{}]',x) or not 5<=len(x)<=60 for x in c['texto']): err.append(f'reporte {i}: texto vacío, muy largo o con símbolos no permitidos')
 for x in avi: print('AVISO',x)
 for x in err: print('ERROR',x)
 print('corte',d['corte'],'·',len(d['los_almendros'])+len(d['san_enrique']),'mediciones ·',len(d['eventos']),'eventos');sys.exit(bool(err))

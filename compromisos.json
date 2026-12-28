@@ -1,0 +1,159 @@
+{
+ "corte": "2026-12-27",
+ "compromisos": [
+  {
+   "fecha": "2026-12-15",
+   "estado": "C",
+   "vence": "",
+   "titulo": [
+    "Medir el agua en las bocatomas de riego",
+    "Measure water at the irrigation intakes"
+   ],
+   "texto": [
+    "La Sociedad Nacional de Agricultura se lo pidió a la autoridad. Encontré resultados recientes de cuatro canales; hay 19 bocatomas.",
+    "Requested by the national farmers' association. I found recent results for four canals; there are 19 intakes."
+   ],
+   "fuente": "https://www.reporteminero.cl/noticia/noticias/2026/12/manganeso-mapocho-94-veces-limite-riego-los-bronces"
+  },
+  {
+   "fecha": "2026-12-09",
+   "estado": "P",
+   "vence": "2026-12-24",
+   "titulo": [
+    "Explicar cuándo se supo del derrame y qué se hizo",
+    "Explain when the spill became known and what was done"
+   ],
+   "texto": [
+    "La Contraloría se lo preguntó a la Superintendencia de Servicios Sanitarios. El plazo vencía el 24 de diciembre. No encontré publicada la respuesta.",
+    "The Comptroller asked the water utilities regulator. The deadline was 24 December. I found no published answer."
+   ],
+   "fuente": "https://www.latercera.com/nacional/noticia/contraloria-entra-al-ruedo-por-contaminacion-al-mapocho-y-sma-revela-que-la-investigacion-esta-en-su-fase-final/"
+  },
+  {
+   "fecha": "2026-12-21",
+   "estado": "P",
+   "vence": "",
+   "titulo": [
+    "Investigar la actuación del Gobierno",
+    "Investigate the government's actions"
+   ],
+   "texto": [
+    "La Cámara creó una comisión investigadora con 60 días para entregar su informe.",
+    "The Chamber of Deputies created an investigative commission with 60 days to report."
+   ],
+   "fuente": "https://www.cnnchile.com/pais/camara-aprueba-por-unanimidad-comision-investigadora-por-emergencia-ambiental-en-los-bronces/"
+  },
+  {
+   "fecha": "2026-12-21",
+   "estado": "P",
+   "vence": "",
+   "titulo": [
+    "Vigilar el río y la vida en sus sedimentos durante tres meses",
+    "Monitor the river and life in its sediment for three months"
+   ],
+   "texto": [
+    "Lo anunció el Ministerio del Medio Ambiente. No encontré resultados publicados.",
+    "Announced by the Environment Ministry. I found no published results."
+   ],
+   "fuente": "https://www.latercera.com/nacional/noticia/sma-cita-nuevamente-a-ejecutivos-de-los-bronces-y-agricultores-alertan-por-posibles-perdidas-de-cultivos/"
+  },
+  {
+   "fecha": "2026-12-22",
+   "estado": "P",
+   "vence": "",
+   "titulo": [
+    "Analizar peces, mariscos y algas del litoral",
+    "Test fish, shellfish and algae along the coast"
+   ],
+   "texto": [
+    "Lo pidieron los pescadores artesanales. No encontré análisis publicados.",
+    "Requested by small-scale fishers. I found no published tests."
+   ],
+   "fuente": "https://eldesconcierto.cl/medio-ambiente/pescadores-artesanales-exigen-aclarar-si-metales-del-mapocho-llegaron-al-litoral-central-y-contaminaron-peces-n5465143"
+  },
+  {
+   "fecha": "2026-12-23",
+   "estado": "P",
+   "vence": "",
+   "titulo": [
+    "Publicar los metales del estuario del Maipo",
+    "Publish metals in the Maipo estuary"
+   ],
+   "texto": [
+    "Científicos de SECOS y la UC tomaron muestras de agua y sedimentos. Los resultados están pendientes.",
+    "Scientists from SECOS and UC sampled water and sediment. Results are pending."
+   ],
+   "fuente": "https://www.diariosustentable.com/2026/12/fueron-millones-de-litros-cientificos-toman-muestras-en-la-desembocadura-del-maipo-para-medir-el-alcance-de-la-contaminacion-del-mapocho/"
+  },
+  {
+   "fecha": "2026-12-23",
+   "estado": "P",
+   "vence": "2026-12-30",
+   "titulo": [
+    "Medir agua y sedimentos del santuario Humedal Río Maipo",
+    "Test water and sediment in the Maipo wetland sanctuary"
+   ],
+   "texto": [
+    "Fundación Cosmos estimó que la información estaría en una semana.",
+    "Fundación Cosmos estimated the information would take about a week."
+   ],
+   "fuente": "https://www.theclinic.cl/2026/12/23/derrames-de-los-bronces-amenazan-al-humedal-rio-maipo-investigan-posibles-danos-en-santuario-con-mas-de-180-especies-de-aves/"
+  },
+  {
+   "fecha": "2026-12-24",
+   "estado": "P",
+   "vence": "",
+   "titulo": [
+    "Publicar las muestras de mar del 23 y 24 de diciembre",
+    "Publish the seawater samples from 23 and 24 December"
+   ],
+   "texto": [
+    "Las tomó la Armada en la desembocadura. No encontré los resultados.",
+    "Taken by the Navy at the river mouth. I found no results."
+   ],
+   "fuente": "https://g5noticias.cl/2026/12/24/monitoreos-realizados-por-la-armada-y-la-seremi-de-salud-no-evidencian-hasta-ahora-alteraciones-en-la-calidad-del-agua-en-la-region-de-valparaiso/"
+  },
+  {
+   "fecha": "2026-12-24",
+   "estado": "P",
+   "vence": "",
+   "titulo": [
+    "Verificar la muerte de peces en El Monte",
+    "Verify the fish deaths in El Monte"
+   ],
+   "texto": [
+    "Sernapesca informó que lo haría. No encontré una causa oficial.",
+    "The fisheries service said it would. I found no official cause."
+   ],
+   "fuente": "https://www.t13.cl/noticia/nacional/derrame-bronces-sernapesca-advierte-posibles-danos-especies-24-12-2026"
+  },
+  {
+   "fecha": "2026-12-25",
+   "estado": "P",
+   "vence": "",
+   "titulo": [
+    "Llegar a 200 muestras semanales de agua, suelo y plantas",
+    "Reach 200 weekly samples of water, soil and plants"
+   ],
+   "texto": [
+    "Es la meta del Ministerio de Agricultura. No encontré resultados por comuna.",
+    "This is the Agriculture Ministry's goal. I found no results by municipality."
+   ],
+   "fuente": "https://www.df.cl/empresas/mineria/gobierno-descarta-vinculo-entre-niveles-de-manganeso-y-emergencia-de-los"
+  },
+  {
+   "fecha": "2026-12-23",
+   "estado": "L",
+   "vence": "",
+   "titulo": [
+    "Publicar los análisis del río en un solo lugar",
+    "Publish river tests in one place"
+   ],
+   "texto": [
+    "El Gobierno abrió el Reporte Mapocho, con acceso a los informes de laboratorio.",
+    "The government launched Reporte Mapocho, with access to the laboratory reports."
+   ],
+   "fuente": "https://www.reporteminero.cl/noticia/noticias/2026/12/gobierno-plataforma-reporte-mapocho-emergencia-los-bronces"
+  }
+ ]
+}
