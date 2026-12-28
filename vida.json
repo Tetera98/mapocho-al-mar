@@ -1,0 +1,408 @@
+{
+ "corte": "2026-12-27",
+ "puntos": [
+  {
+   "clase": "T",
+   "p": [
+    -70.9351,
+    -33.6594
+   ],
+   "nombre": [
+    "Campings del río, Talagante",
+    "Riverside campsites, Talagante"
+   ],
+   "tipo": [
+    "Turismo · ubicación referencial",
+    "Tourism · indicative location"
+   ],
+   "texto": [
+    "El municipio ordenó clausurar campings junto al río, según informó el alcalde el 20 de diciembre. No encontré cuántos son, sus pérdidas ni su reapertura.",
+    "The municipality ordered riverside campsites closed, as the mayor reported on 20 December. I found no count, losses or reopening."
+   ],
+   "fuente": "https://www.24horas.cl/actualidad/nacional/alcalde-de-talagante-derrame-los-bronces-chernobil",
+   "fuente2": "https://www.t13.cl/noticia/nacional/talagante-advierte-agricultores-perderan-toda-su-siembra-por-contaminacion-del-20-12-2026"
+  },
+  {
+   "clase": "T",
+   "p": [
+    -70.6235,
+    -33.4158
+   ],
+   "nombre": [
+    "Piscina Tupahue",
+    "Tupahue swimming pool"
+   ],
+   "tipo": [
+    "Recreación · Parque Metropolitano",
+    "Recreation · Metropolitan Park"
+   ],
+   "texto": [
+    "Parquemet la cerró de forma preventiva el 23 de diciembre, en plena temporada. No encontré su reapertura.",
+    "The parks agency closed it as a precaution on 23 December, in high season. I found no reopening."
+   ],
+   "fuente": "https://www.cooperativa.cl/noticias/pais/ciudades/santiago/dictan-cierres-preventivos-en-tres-parques-de-la-rm-tras-derrame-en-el/2026-12-23/165552.html"
+  },
+  {
+   "clase": "T",
+   "p": [
+    -70.663,
+    -33.4308
+   ],
+   "nombre": [
+    "Parque de los Reyes",
+    "Los Reyes Park"
+   ],
+   "tipo": [
+    "Recreación · Santiago",
+    "Recreation · Santiago"
+   ],
+   "texto": [
+    "La Municipalidad de Santiago lo cerró de forma preventiva, según se informó el 24 de diciembre. No encontré su reapertura.",
+    "The Municipality of Santiago closed it as a precaution, as reported on 24 December. I found no reopening."
+   ],
+   "fuente": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/24/peligro-rio-contaminado-cierran-preventivamente-parque-de-los-reyes-tras-desastre-de-los-bronces.shtml"
+  },
+  {
+   "clase": "H",
+   "p": [
+    -70.8,
+    -33.43
+   ],
+   "nombre": [
+    "Parque Sportivo Laguna Pudahuel",
+    "Laguna Pudahuel Sports Park"
+   ],
+   "tipo": [
+    "Memoria · ubicación referencial",
+    "Heritage · indicative location"
+   ],
+   "texto": [
+    "Paseo de comienzos del siglo XX, con hotel, canchas y restaurante. La laguna ya no existe.",
+    "An early 20th-century resort with a hotel, courts and a restaurant. The lagoon no longer exists."
+   ],
+   "fuente": "https://www.latercera.com/la-tercera-sabado/noticia/columna-de-rodrigo-guendelman-mapocho-aguas-abajo-un-universo-por-descubrir/7TMLCOJMSBD4RNI6GSSNVHBKIA/"
+  },
+  {
+   "clase": "H",
+   "p": [
+    -70.8004,
+    -33.5455
+   ],
+   "nombre": [
+    "Balneario El Bosque",
+    "El Bosque resort"
+   ],
+   "tipo": [
+    "Memoria · Maipú · ubicación aproximada",
+    "Heritage · Maipú · approximate location"
+   ],
+   "texto": [
+    "Antiguo balneario. El terremoto de 1985 hizo desaparecer su vertiente principal.",
+    "A former bathing resort. The 1985 earthquake made its main spring disappear."
+   ],
+   "fuente": "https://www.latercera.com/la-tercera-sabado/noticia/columna-de-rodrigo-guendelman-mapocho-aguas-abajo-un-universo-por-descubrir/7TMLCOJMSBD4RNI6GSSNVHBKIA/"
+  },
+  {
+   "clase": "H",
+   "p": [
+    -70.8977,
+    -33.5978
+   ],
+   "nombre": [
+    "Balneario El Trapiche",
+    "El Trapiche resort"
+   ],
+   "tipo": [
+    "Memoria y parque actual · Peñaflor",
+    "Heritage and present-day park · Peñaflor"
+   ],
+   "texto": [
+    "Recibió 100 mil turistas en 1958. El balneario ya no está; queda el parque, junto a la reserva natural municipal.",
+    "It received 100,000 tourists in 1958. The resort is gone; the park remains, beside the municipal nature reserve."
+   ],
+   "fuente": "https://www.latercera.com/la-tercera-sabado/noticia/columna-de-rodrigo-guendelman-mapocho-aguas-abajo-un-universo-por-descubrir/7TMLCOJMSBD4RNI6GSSNVHBKIA/"
+  },
+  {
+   "clase": "H",
+   "p": [
+    -70.9071,
+    -33.6055
+   ],
+   "nombre": [
+    "Balneario Laguna Peñaflor",
+    "Laguna Peñaflor resort"
+   ],
+   "tipo": [
+    "Memoria · Peñaflor · ubicación aproximada",
+    "Heritage · Peñaflor · approximate location"
+   ],
+   "texto": [
+    "Funcionó entre 1920 y 1990, con una laguna de seis hectáreas. Hoy hay viviendas en su lugar.",
+    "It operated from 1920 to 1990, with a six-hectare lagoon. Housing now stands there."
+   ],
+   "fuente": "https://www.latercera.com/la-tercera-sabado/noticia/columna-de-rodrigo-guendelman-mapocho-aguas-abajo-un-universo-por-descubrir/7TMLCOJMSBD4RNI6GSSNVHBKIA/"
+  },
+  {
+   "clase": "H",
+   "p": [
+    -70.9518,
+    -33.6732
+   ],
+   "nombre": [
+    "Balneario Tegualda",
+    "Tegualda resort"
+   ],
+   "tipo": [
+    "Memoria · Talagante",
+    "Heritage · Talagante"
+   ],
+   "texto": [
+    "Abrió en 1971. Su laguna, de casi tres hectáreas, ya no existe.",
+    "It opened in 1971. Its lagoon, almost three hectares, no longer exists."
+   ],
+   "fuente": "https://www.latercera.com/la-tercera-sabado/noticia/columna-de-rodrigo-guendelman-mapocho-aguas-abajo-un-universo-por-descubrir/7TMLCOJMSBD4RNI6GSSNVHBKIA/"
+  },
+  {
+   "clase": "H",
+   "p": [
+    -70.9788,
+    -33.6826
+   ],
+   "nombre": [
+    "Ecoparque y balneario El Paraíso",
+    "Ecopark and El Paraíso resort"
+   ],
+   "tipo": [
+    "Memoria y parque actual · El Monte · ubicación aproximada",
+    "Heritage and present-day park · El Monte · approximate location"
+   ],
+   "texto": [
+    "El Paraíso funcionó entre 1940 y 1990 con agua del Mapocho. Hoy la comuna consolida un parque junto al río.",
+    "El Paraíso operated from 1940 to 1990 with Mapocho water. The municipality is now consolidating a riverside park."
+   ],
+   "fuente": "https://www.latercera.com/la-tercera-sabado/noticia/columna-de-rodrigo-guendelman-mapocho-aguas-abajo-un-universo-por-descubrir/7TMLCOJMSBD4RNI6GSSNVHBKIA/"
+  },
+  {
+   "clase": "N",
+   "p": [
+    -70.4546,
+    -33.3705
+   ],
+   "nombre": [
+    "Especies en Lo Barnechea",
+    "Species in Lo Barnechea"
+   ],
+   "tipo": [
+    "Registro ciudadano · 2 km a la redonda",
+    "Citizen records · within 2 km"
+   ],
+   "texto": [
+    "143 registros de 88 especies o grupos antes del 25 de noviembre; 4 desde entonces.",
+    "143 records of 88 species or groups before 25 November; 4 since."
+   ],
+   "fuente": "https://www.inaturalist.org/observations?project_id=117785&lat=-33.3705&lng=-70.4546&radius=2"
+  },
+  {
+   "clase": "N",
+   "p": [
+    -70.5781,
+    -33.3809
+   ],
+   "nombre": [
+    "Especies en Vitacura",
+    "Species in Vitacura"
+   ],
+   "tipo": [
+    "Registro ciudadano · 2 km a la redonda",
+    "Citizen records · within 2 km"
+   ],
+   "texto": [
+    "664 registros de 200 especies o grupos antes del 25 de noviembre; 1 desde entonces.",
+    "664 records of 200 species or groups before 25 November; 1 since."
+   ],
+   "fuente": "https://www.inaturalist.org/observations?project_id=117785&lat=-33.3809&lng=-70.5781&radius=2"
+  },
+  {
+   "clase": "N",
+   "p": [
+    -70.6133,
+    -33.4209
+   ],
+   "nombre": [
+    "Especies en Providencia",
+    "Species in Providencia"
+   ],
+   "tipo": [
+    "Registro ciudadano · 2 km a la redonda",
+    "Citizen records · within 2 km"
+   ],
+   "texto": [
+    "1.276 registros de 233 especies o grupos antes del 25 de noviembre; 32 desde entonces.",
+    "1,276 records of 233 species or groups before 25 November; 32 since."
+   ],
+   "fuente": "https://www.inaturalist.org/observations?project_id=117785&lat=-33.4209&lng=-70.6133&radius=2"
+  },
+  {
+   "clase": "N",
+   "p": [
+    -70.6906,
+    -33.4185
+   ],
+   "nombre": [
+    "Especies en Quinta Normal",
+    "Species in Quinta Normal"
+   ],
+   "tipo": [
+    "Registro ciudadano · 2 km a la redonda",
+    "Citizen records · within 2 km"
+   ],
+   "texto": [
+    "141 registros de 84 especies o grupos antes del 25 de noviembre; 0 desde entonces.",
+    "141 records of 84 species or groups before 25 November; 0 since."
+   ],
+   "fuente": "https://www.inaturalist.org/observations?project_id=117785&lat=-33.4185&lng=-70.6906&radius=2"
+  },
+  {
+   "clase": "N",
+   "p": [
+    -70.7834,
+    -33.4138
+   ],
+   "nombre": [
+    "Especies en Pudahuel",
+    "Species in Pudahuel"
+   ],
+   "tipo": [
+    "Registro ciudadano · 2 km a la redonda",
+    "Citizen records · within 2 km"
+   ],
+   "texto": [
+    "242 registros de 95 especies o grupos antes del 25 de noviembre; 6 desde entonces.",
+    "242 records of 95 species or groups before 25 November; 6 since."
+   ],
+   "fuente": "https://www.inaturalist.org/observations?project_id=117785&lat=-33.4138&lng=-70.7834&radius=2"
+  },
+  {
+   "clase": "N",
+   "p": [
+    -70.8165,
+    -33.4967
+   ],
+   "nombre": [
+    "Especies en El Trebal",
+    "Species in El Trebal"
+   ],
+   "tipo": [
+    "Registro ciudadano · 2 km a la redonda",
+    "Citizen records · within 2 km"
+   ],
+   "texto": [
+    "224 registros de 83 especies o grupos antes del 25 de noviembre; 34 desde entonces.",
+    "224 records of 83 species or groups before 25 November; 34 since."
+   ],
+   "fuente": "https://www.inaturalist.org/observations?project_id=117785&lat=-33.4967&lng=-70.8165&radius=2"
+  },
+  {
+   "clase": "N",
+   "p": [
+    -70.8075,
+    -33.5362
+   ],
+   "nombre": [
+    "Especies en Padre Hurtado",
+    "Species in Padre Hurtado"
+   ],
+   "tipo": [
+    "Registro ciudadano · 2 km a la redonda",
+    "Citizen records · within 2 km"
+   ],
+   "texto": [
+    "4.973 registros de 653 especies o grupos antes del 25 de noviembre; 118 desde entonces. El tramo más observado del río.",
+    "4,973 records of 653 species or groups before 25 November; 118 since. The most observed stretch of the river."
+   ],
+   "fuente": "https://www.inaturalist.org/observations?project_id=117785&lat=-33.5362&lng=-70.8075&radius=2"
+  },
+  {
+   "clase": "N",
+   "p": [
+    -70.9011,
+    -33.5971
+   ],
+   "nombre": [
+    "Especies en Peñaflor",
+    "Species in Peñaflor"
+   ],
+   "tipo": [
+    "Registro ciudadano · 2 km a la redonda",
+    "Citizen records · within 2 km"
+   ],
+   "texto": [
+    "1.900 registros de 453 especies o grupos antes del 25 de noviembre; 11 desde entonces.",
+    "1,900 records of 453 species or groups before 25 November; 11 since."
+   ],
+   "fuente": "https://www.inaturalist.org/observations?project_id=117785&lat=-33.5971&lng=-70.9011&radius=2"
+  },
+  {
+   "clase": "N",
+   "p": [
+    -70.9351,
+    -33.6594
+   ],
+   "nombre": [
+    "Especies en Talagante",
+    "Species in Talagante"
+   ],
+   "tipo": [
+    "Registro ciudadano · 2 km a la redonda",
+    "Citizen records · within 2 km"
+   ],
+   "texto": [
+    "287 registros de 116 especies o grupos antes del 25 de noviembre; 14 desde entonces.",
+    "287 records of 116 species or groups before 25 November; 14 since."
+   ],
+   "fuente": "https://www.inaturalist.org/observations?project_id=117785&lat=-33.6594&lng=-70.9351&radius=2"
+  },
+  {
+   "clase": "N",
+   "p": [
+    -70.9833,
+    -33.6846
+   ],
+   "nombre": [
+    "Especies en El Monte",
+    "Species in El Monte"
+   ],
+   "tipo": [
+    "Registro ciudadano · 2 km a la redonda",
+    "Citizen records · within 2 km"
+   ],
+   "texto": [
+    "125 registros de 58 especies o grupos antes del 25 de noviembre; 3 desde entonces. El 20 de diciembre se registraron aquí carpas moribundas; no hay una causa confirmada.",
+    "125 records of 58 species or groups before 25 November; 3 since. On 20 December dying carp were recorded here; no cause is confirmed."
+   ],
+   "fuente": "https://www.inaturalist.org/observations?project_id=117785&lat=-33.6846&lng=-70.9833&radius=2",
+   "fuente2": "https://www.inaturalist.org/observations/421824945"
+  },
+  {
+   "clase": "G",
+   "p": [
+    -70.992,
+    -33.6899
+   ],
+   "nombre": [
+    "Plan de gestión del humedal",
+    "Wetland management plan"
+   ],
+   "tipo": [
+    "El Monte y Talagante · entregado en 2026",
+    "El Monte and Talagante · delivered in 2026"
+   ],
+   "texto": [
+    "Lo elaboró Mapocho 42K Lab (UC) con ambos municipios y organizaciones. En septiembre acordaron un comité y un monitoreo conjunto. No encontré resultados posteriores al derrame.",
+    "Drafted by Mapocho 42K Lab (UC) with both municipalities and local groups. In September they agreed on a committee and joint monitoring. I found no results after the spill."
+   ],
+   "fuente": "https://elmaipo.cl/el-monte-y-talagante-avanzan-en-la-gestion-conjunta-del-humedal-urbano-rio-mapocho/",
+   "fuente2": "https://estudiosurbanos.uc.cl/gestion-de/"
+  }
+ ]
+}

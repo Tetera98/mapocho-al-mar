@@ -64,7 +64,7 @@ aside section{margin-top:20px}h2{font-size:16px;font-weight:800;margin-bottom:8p
 </style>
 <main><div id="izq">
 <div id="map" class="noche" role="application" aria-label="Mapa 3D"><div id="msg">Cargando… / Loading…</div><div id="labs"></div><div id="tip"></div>
-<div id="cams"></div><button id="hbtn"></button><div id="hist" hidden></div><div id="lec" role="group" hidden><button data-x="c"></button><button data-x="v"></button><button data-x="a"></button></div><div id="lnota" role="status" hidden></div><div id="bl"><div id="cap" hidden></div><div id="mk" hidden></div></div><button id="loc" aria-label="Chile"></button></div>
+<div id="cams"></div><button id="hbtn"></button><div id="hist" hidden></div><div id="lec" role="group" hidden><button data-x="c"></button><button data-x="v"></button><button data-x="a"></button><button data-x="t"></button></div><div id="lnota" role="status" hidden></div><div id="bl"><div id="cap" hidden></div><div id="mk" hidden></div></div><button id="loc" aria-label="Chile"></button></div>
 <div id="tm"><button class="b" id="play" aria-label="Play"></button><div><div id="dia"></div><div id="ev" aria-live="polite"></div></div><div id="ch"><input type="range" id="t" min="0" max="86" step="1" aria-label="Fecha"><svg aria-hidden="true"></svg></div><div id="cht"></div></div>
 </div>
 <style>
@@ -86,6 +86,7 @@ input[type=checkbox]{width:20px;height:20px;flex:none;accent-color:var(--rio)}#e
 html.facil aside,html.facil #tm,html.facil dialog{zoom:1.2}html.facil{--soft:var(--ink);--line:light-dark(#5b6b70,#8fa9b5)}html.facil #tm{--soft:#fff;--line:#8fa9b5}html.facil a{text-decoration-thickness:2px}html.facil *,html.facil *::before,html.facil *::after{animation:none!important;transition:none!important}html.facil dialog{width:min(460px,calc((100vw - 24px)/1.2));max-height:calc((100dvh - 24px)/1.2)}html.facil #labs .k1{font-size:13.5px}
 #dosd{margin-top:12px;padding:10px 13px;border-radius:12px;font-size:14.5px;background:light-dark(#e4eef2,#143247)}.dosd .f:has(#modo),.dosd #fx,.dosd #fa,.dosd label:has(#cap-flu),.dosd label:has(#cap-gir){display:none!important}
 .fz{display:flex;gap:3px;height:14px}.fz i{border-radius:7px;min-width:8px}
+@media(min-width:821px){#lnota{top:126px;bottom:auto;left:12px;right:auto;transform:none}}
 #nov{border:1px solid var(--line);border-left:5px solid #ff5a3c;border-radius:14px;padding:13px 15px;margin-top:18px;font-size:15px}#nov b{font-weight:800}#nov p{margin-top:5px}
 .gr svg{display:block;width:100%;height:auto}.dl{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 #imp{display:none}@media print{@page{margin:16mm}html,body{height:auto;background:#fff}main,dialog{display:none!important}#imp{display:block;color:#111;font:11pt/1.4 Overpass,"Segoe UI",sans-serif}#imp h1{font-size:24pt}#imp h2{font-size:12.5pt;margin:12pt 0 3pt}#imp img{width:100%;max-height:62mm;object-fit:cover;border-radius:6pt;margin:8pt 0}#imp table{width:100%;border-collapse:collapse;margin-top:4pt}#imp td,#imp th{border-top:.6pt solid #999;padding:4pt 6pt 4pt 0;text-align:left;vertical-align:top;font-size:9.5pt}#imp tr{break-inside:avoid}#imp small{display:block;font-size:8pt;color:#444;overflow-wrap:anywhere}#imp a{color:#111}}
@@ -125,5 +126,5 @@ body.historia aside,body.historia #tm,body.historia #cams,body.historia #lec,bod
 </aside></main><div id="imp" aria-hidden="true"></div><dialog id="ficha" aria-labelledby="fn"></dialog>
 <script src="lib/three.min.js"></script>
 <script src="lib/OrbitControls.js"></script>
-<script src="textos.js?v=8c37dd44"></script><script src="extras.js?v=8c7b25f8"></script><script src="mapa.js?v=4b5ff28f"></script>
+<script src="textos.js?v=76e0e159"></script><script src="extras.js?v=eefc1e30"></script><script src="mapa.js?v=97587f9f"></script>
 </body></html>

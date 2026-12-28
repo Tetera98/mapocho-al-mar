@@ -11,6 +11,10 @@ def dia(x,q):
     if not date(2026,11,24)<=f<=hoy: err.append(f'{q}: fecha fuera de rango {x}')
     return f
 corte=dia(d['corte'],'corte')
+if (R/'vida.json').exists():
+    for i,p in enumerate(json.loads((R/'vida.json').read_text('utf8'))['puntos']):
+        if p.get('clase') not in ('T','H','N','G') or not (-72.5<p['p'][0]<-69.5 and -34.5<p['p'][1]<-32.9): err.append(f'vida {i}: clase o ubicación inválida')
+        if not p['fuente'].startswith('https://') or any(len(p[k])!=2 or not all(p[k]) for k in ('nombre','tipo','texto')): err.append(f'vida {i}: falta fuente o traducción')
 for s in ('los_almendros','san_enrique','dga_los_almendros'):
     ant=None
     for k,v in sorted(d[s].items()):
