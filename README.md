@@ -20,8 +20,8 @@ Un vínculo no significa que el agua de la llave esté contaminada. Los análisi
 
 | Elemento | Tipo |
 |---|---|
-| Barras de manganeso | Medición diaria publicada. Desde el 23 de diciembre, en otro punto del río |
-| Color del río en el tiempo | Estimación: medición en Los Almendros trasladada aguas abajo |
+| Barras de manganeso | Serie oficial de la captación San Enrique (Aguas Andinas, en el Reporte Mapocho). Máximo del día hasta el 22 de diciembre; después, una medición puntual |
+| Color del río en el tiempo | Estimación: serie de San Enrique trasladada aguas abajo |
 | Mar hasta el 23 de diciembre | Simulación de mapocho_sim (mediana de 100 corridas) |
 | Mar desde el 23 de diciembre | Escenario propio con la deriva promedio del mes anterior |
 | Qué falta medir | Revisión propia de fuentes públicas. «No encontré» no prueba que la medición no exista |
@@ -32,7 +32,7 @@ La fecha de corte está en `datos.json`. Cada actualización se propone en un *p
 ## Archivos
 
 - `index.html`, `mapa.js`, `textos.js`: la página. Todos los textos, en español e inglés, están en `textos.js`.
-- `datos.json`: fecha de corte, mediciones diarias y hechos, cada uno con su fuente. Cambia en la actualización diaria.
+- `datos.json`: fecha de corte, mediciones diarias y hechos, cada uno con su fuente. `san_enrique` es la serie principal; `los_almendros`, la que entrega la empresa a la SMA; `dga_los_almendros`, el contraste de la DGA. Cambia en la actualización diaria.
 - `vacios.json`: qué resultados públicos hay por comuna. Estados: `P` publicado y posterior al 19 de diciembre, `V` publicado pero anterior, `M` tomado o informado sin detalle por comuna, `N` no se encontró. `textos` guarda cada estado con su explicación y fuente; `comunas` apunta a esa lista.
 - `extras.js`: buscador y ficha por comuna, impresión, historia guiada, antes y después, recuperación, humedal, reloj de respuestas, reportes, avisos, descarga de datos y lectura fácil.
 - `recuperacion.json`: señales de que el río vuelve a su estado anterior. Mismos estados que `compromisos.json`.
@@ -46,6 +46,14 @@ La fecha de corte está en `datos.json`. Cada actualización se propone en un *p
 - `herramientas/`: programas con que se armaron los datos, como referencia. Requieren descargar antes las fuentes y ajustar las rutas.
 
 Para verlo en tu computador: `python3 -m http.server` en esta carpeta y abre `http://localhost:8000`.
+
+## Orden de las fuentes
+
+1. El documento original de quien midió o decidió: laboratorio de la DGA, Reporte Mapocho, SMA (SNIFA), ACHIPIA, SISS, Minsal, Diario Oficial y Ley Chile.
+2. Universidades y centros de investigación.
+3. Prensa, solo si no se encuentra lo anterior. El panel lista esos casos en «¿Qué tan sólidas son las fuentes?».
+
+Si hay un dato de la empresa y otro de un organismo independiente, se muestran los dos y se dice quién midió cada uno.
 
 ## Actualizar los datos
 

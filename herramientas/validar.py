@@ -11,7 +11,7 @@ def dia(x,q):
     if not date(2026,11,24)<=f<=hoy: err.append(f'{q}: fecha fuera de rango {x}')
     return f
 corte=dia(d['corte'],'corte')
-for s in ('los_almendros','san_enrique'):
+for s in ('los_almendros','san_enrique','dga_los_almendros'):
     ant=None
     for k,v in sorted(d[s].items()):
         f=dia(k,s)
@@ -19,6 +19,8 @@ for s in ('los_almendros','san_enrique'):
         if f and corte and f>corte: err.append(f'{s} {k}: posterior al corte')
         if ant and not .1<v/ant<10: avi.append(f'{s} {k}: salto grande, {ant} a {v} mg/L. Confirmar con dos fuentes')
         ant=v
+for s in ('los_almendros','san_enrique','dga_los_almendros'):
+    if not str(d.get('fuentes',{}).get(s,'')).startswith('https://'): err.append(f'{s}: falta fuente https')
 for i,e in enumerate(d['eventos']):
     f=dia(e.get('fecha',''),f'evento {i}')
     if f and corte and f>corte: err.append(f'evento {i}: posterior al corte')
@@ -53,7 +55,7 @@ for i,c in enumerate(json.loads((R/'reportes.json').read_text('utf8'))['reportes
     if any(re.search(r'[<>{}]',x) or not 5<=len(x)<=60 for x in c['texto']): err.append(f'reporte {i}: texto vacío, muy largo o con símbolos no permitidos')
 for i,a in enumerate(json.loads((R/'areas.json').read_text('utf8'))['areas']):
     if a['clase'] not in 'ABCUD': err.append(f'área {i}: clase desconocida')
-    if not a['fuente'].startswith('https://'): err.append(f'área {i}: falta fuente https')
+    if not a['fuente'].startswith('https://') or not a.get('fuente2','https://').startswith('https://'): err.append(f'área {i}: falta fuente https')
     if any(re.search(r'[<>{}]',x) or not 5<=len(x)<=300 for k in ('nombre','tipo','texto') for x in a[k]): err.append(f'área {i}: texto vacío, muy largo o con símbolos no permitidos')
 N={o['n'] for o in json.loads((R/'region.json').read_text('utf8'))['comunas']};ch=json.loads((R/'cambios.json').read_text('utf8'))['cambios']
 if len({c['id'] for c in ch})<len(ch): err.append('cambios: hay un id repetido')

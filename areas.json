@@ -79,7 +79,8 @@
     "Aquí se confirmaron peces muertos, en el sector La Patera. No hay una causa oficial publicada.",
     "Dead fish were confirmed here, in the La Patera area. No official cause has been published."
    ],
-   "fuente": "https://es.wikipedia.org/wiki/R%C3%ADo_Mapocho"
+   "fuente": "https://www.bcn.cl/leychile/navegar?i=1171214",
+   "fuente2": "https://www.t13.cl/noticia/nacional/derrame-bronces-sernapesca-advierte-posibles-danos-especies-24-12-2026"
   },
   {
    "clase": "A",
@@ -99,7 +100,8 @@
     "Más de 180 especies de aves. Se anunciaron muestras de agua y sedimentos; no encontré los resultados.",
     "More than 180 bird species. Water and sediment sampling was announced; I found no results."
    ],
-   "fuente": "https://www.theclinic.cl/2026/12/23/derrames-de-los-bronces-amenazan-al-humedal-rio-maipo-investigan-posibles-danos-en-santuario-con-mas-de-180-especies-de-aves/"
+   "fuente": "https://www.bcn.cl/leychile/navegar?idNorma=1147361",
+   "fuente2": "https://www.theclinic.cl/2026/12/23/derrames-de-los-bronces-amenazan-al-humedal-rio-maipo-investigan-posibles-danos-en-santuario-con-mas-de-180-especies-de-aves/"
   },
   {
    "clase": "B",
@@ -119,7 +121,8 @@
     "Tres lagunas de Llolleo conectadas con la desembocadura del Maipo. Un tribunal ordenó revisar sus límites. No encontré análisis publicados.",
     "Three lagoons in Llolleo connected to the mouth of the Maipo. A court ordered its boundaries reviewed. I found no published tests."
    ],
-   "fuente": "https://g5noticias.cl/?p=799691"
+   "fuente": "https://www.bcn.cl/leychile/navegar?idNorma=1203434",
+   "fuente2": "https://g5noticias.cl/?p=799691"
   },
   {
    "clase": "C",
@@ -139,7 +142,8 @@
     "Humedal de importancia internacional, al sur de la desembocadura. La simulación pasó cerca a comienzos de diciembre. No encontré mediciones.",
     "A wetland of international importance south of the river mouth. The simulation passed nearby in early December. I found no measurements."
    ],
-   "fuente": "https://es.mongabay.com/2021/02/humedal-en-chile-por-que-el-yali-cuna-de-las-aves-esta-contaminado-y-seco/"
+   "fuente": "https://www.bcn.cl/leychile/navegar?idNorma=19871",
+   "fuente2": "https://es.mongabay.com/2021/02/humedal-en-chile-por-que-el-yali-cuna-de-las-aves-esta-contaminado-y-seco/"
   },
   {
    "clase": "C",
@@ -179,7 +183,7 @@
     "Protege al pingüino de Humboldt y otras aves. La simulación llega cerca el 11 de diciembre, muy diluida. No encontré mediciones.",
     "It protects Humboldt penguins and other birds. The simulation gets close on 11 December, very diluted. I found no measurements."
    ],
-   "fuente": "https://es.wikipedia.org/wiki/Islote_P%C3%A1jaros_Ni%C3%B1os"
+   "fuente": "https://simbio.mma.gob.cl/CbaAP/DownloadDocument/3943"
   },
   {
    "clase": "C",
@@ -259,7 +263,7 @@
     "Queda en el valle vecino y contiene ductos e instalaciones de la mina. La empresa pidió en junio cambiar su categoría; no hay decisión final. No encontré que el derrame lo tocara.",
     "It lies in the neighboring valley and holds pipelines and facilities of the mine. In June the company asked to change its category; there is no final decision. I found no sign the spill reached it."
    ],
-   "fuente": "https://www.ex-ante.cl/nacional/toledo-solicitud-de-anglo-american-derrame/"
+   "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2914542.pdf"
   },
   {
    "clase": "D",
@@ -319,7 +323,7 @@
     "Quebrada con bosque y agua propia que baja al mar. No recibe agua del Maipo.",
     "A wooded ravine with its own water flowing to the sea. It receives no water from the Maipo."
    ],
-   "fuente": "https://es.wikipedia.org/wiki/Litoral_Poeta_de_las_Artes"
+   "fuente": "https://www.bcn.cl/leychile/navegar?idNorma=1110507"
   }
  ]
 }

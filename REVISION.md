@@ -7,8 +7,8 @@
 | Tema | Qué mirar | Dónde está |
 |---|---|---|
 | Calidad del agua | ¿Es correcto comparar con 0,2 mg/L (norma de riego), 0,6 mg/L (exigencia para volver a captar) y 0,64 mg/L (mediana de 2026 antes del derrame)? | «El río antes y después», «¿Se está recuperando?» |
-| Series de manganeso | ¿Son comparables Los Almendros y San Enrique? Hoy se dibujan juntas, con distinta marca y una advertencia. | `datos.json` |
-| Color del río | La medición de Los Almendros se traslada aguas abajo a 4,7 km/h, sin dilución ni sedimentación. ¿Es aceptable como estimación visual? | `mapa.js`, función `tinte` |
+| Series de manganeso | La serie principal es San Enrique, leída del gráfico oficial. ¿Es correcto mostrar aparte Los Almendros, que informa la empresa? En los tres días comunes la DGA obtuvo cerca de la mitad, a otra hora. | `datos.json` |
+| Color del río | La medición de San Enrique se traslada aguas abajo a 4,7 km/h, sin dilución ni sedimentación. ¿Es aceptable como estimación visual? | `mapa.js`, función `tinte` |
 | Mar hasta el 23 de diciembre | ¿Se representa bien la mediana de 100 corridas de mapocho_sim? Se omiten las tres filas del borde norte por acumulación artificial. | `region.json`, `mapa.js`, función `mar` |
 | Mar después del 23 de diciembre | Escenario propio con la deriva media del mes anterior. ¿Es razonable mostrarlo o conviene quitarlo? | `herramientas/mar.py` |
 | Comunas | ¿Es correcta la separación entre vínculo directo, indirecto, por vigilar y medida regional? | `region.json`, campo `c` |
@@ -19,8 +19,8 @@
 
 ## Límites conocidos
 
-- La serie diaria cambia de punto el 23 de diciembre.
-- El valor del 25 de noviembre en el color del río es una estimación, no una medición.
+- La serie de San Enrique es el máximo del día hasta el 22 de diciembre y una medición puntual desde el 23.
+- El gráfico oficial no dice si el manganeso es total o disuelto.
 - El relieve del borde sur poniente, la costa norte y el borde norte es más grueso.
 - «No encontré» describe una búsqueda, no prueba que la medición no exista.
 
