@@ -67,6 +67,9 @@ for i,c in enumerate(r['indicadores']):
     if c['estado'] not in 'PCL': err.append(f'indicador {i}: estado desconocido')
     if not c['fuente'].startswith('https://'): err.append(f'indicador {i}: falta fuente https')
     if any(re.search(r'[<>{}]',x) or not 10<=len(x)<=260 for x in c['titulo']+c['texto']): err.append(f'indicador {i}: texto vacío, muy largo o con símbolos no permitidos')
+import hashlib
+for f in ('textos.js','extras.js','mapa.js'):
+    if f'src="{f}?v={hashlib.sha256((R/f).read_bytes()).hexdigest()[:8]}"' not in (R/'index.html').read_text('utf8'): err.append(f'{f} cambió: corre herramientas/version.py')
 for x in avi: print('AVISO',x)
 for x in err: print('ERROR',x)
 print('corte',d['corte'],'·',len(d['los_almendros'])+len(d['san_enrique']),'mediciones ·',len(d['eventos']),'eventos');sys.exit(bool(err))

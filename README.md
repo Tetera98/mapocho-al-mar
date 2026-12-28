@@ -54,6 +54,8 @@ Para verlo en tu computador: `python3 -m http.server` en esta carpeta y abre `ht
 3. Si el cambio importa a una comuna, agrégalo a `cambios.json` y corre `python3 herramientas/avisos.py`.
 4. No reemplaces una medición publicada sin explicar por qué.
 
+Si cambias `mapa.js`, `textos.js` o `extras.js`, corre `python3 herramientas/version.py` antes de publicar.
+
 ## Enlaces directos
 
 - Mapa en 2D, sin necesidad de aceleración gráfica: `#plano`. Aparece solo cuando el equipo no puede abrir el 3D.
