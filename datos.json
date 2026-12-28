@@ -1,0 +1,49 @@
+{
+"corte": "2026-12-27",
+"unidad": "mg/L de manganeso",
+"los_almendros": {
+  "2026-11-24": 0.51,
+  "2026-12-03": 18.73,
+  "2026-12-04": 35.13,
+  "2026-12-05": 38.15,
+  "2026-12-06": 35.02,
+  "2026-12-09": 6.56,
+  "2026-12-10": 3.47,
+  "2026-12-11": 5.07,
+  "2026-12-12": 5.88,
+  "2026-12-13": 4.07,
+  "2026-12-14": 10.86,
+  "2026-12-15": 3.74,
+  "2026-12-16": 3.14,
+  "2026-12-17": 2.44,
+  "2026-12-18": 1.84,
+  "2026-12-19": 94.1,
+  "2026-12-20": 95.25,
+  "2026-12-21": 4.8,
+  "2026-12-22": 3.3
+},
+"san_enrique": {
+  "2026-12-23": 0.95,
+  "2026-12-24": 0.795,
+  "2026-12-25": 0.693,
+  "2026-12-26": 0.601,
+  "2026-12-27": 0.47
+},
+"fuente_san_enrique": "https://www.gob.cl/reportemapocho/",
+"eventos": [
+  {"fecha": "2026-11-25", "tarde": false, "es": "Una falla eléctrica en la mina detiene las bombas. Entre 6.500 y 8.500 m³ de solución ácida caen al estero San Francisco.", "en": "A power failure at the mine stops the pumps. Between 6,500 and 8,500 m³ of acid solution spill into San Francisco creek.", "fuente": "https://www.df.cl/empresas/mineria/los-bronces-cronologia-de-las-fallas-riesgos-y-posibles-sanciones"},
+  {"fecha": "2026-11-27", "tarde": true, "es": "Se rompe una tubería y empieza a salir solución neutralizada, con mucho manganeso.", "en": "A pipe breaks and neutralized solution, high in manganese, starts flowing out.", "fuente": "https://www.df.cl/empresas/mineria/los-bronces-cronologia-de-las-fallas-riesgos-y-posibles-sanciones"},
+  {"fecha": "2026-12-01", "tarde": false, "es": "Aguas Andinas cierra la captación del Mapocho y detiene seis plantas de agua potable.", "en": "The water utility Aguas Andinas closes its Mapocho intake and stops six drinking water plants.", "fuente": "https://www.df.cl/empresas/mineria/los-bronces-cronologia-de-las-fallas-riesgos-y-posibles-sanciones"},
+  {"fecha": "2026-12-03", "tarde": false, "es": "Nuevo derrame en la quebrada Los Piches. El manganeso llega a 38 mg/L el día 5.", "en": "Another spill at Los Piches ravine. Manganese reaches 38 mg/L on the 5th.", "fuente": "https://www.radiogalactika.cl/los-bronces-el-rio-que-se-volvio-verde-y-las-preguntas-que-llegan-hasta-el-mar/"},
+  {"fecha": "2026-12-09", "tarde": false, "es": "El manganeso baja, pero sigue unas 20 veces sobre la norma de riego.", "en": "Manganese falls but stays about 20 times above the irrigation standard.", "fuente": "https://www.radiogalactika.cl/los-bronces-el-rio-que-se-volvio-verde-y-las-preguntas-que-llegan-hasta-el-mar/"},
+  {"fecha": "2026-12-14", "tarde": false, "es": "Repunte a 10,9 mg/L. El río sigue recibiendo descargas.", "en": "A rebound to 10.9 mg/L. The river is still receiving discharges.", "fuente": "https://www.radiogalactika.cl/los-bronces-el-rio-que-se-volvio-verde-y-las-preguntas-que-llegan-hasta-el-mar/"},
+  {"fecha": "2026-12-17", "tarde": false, "es": "La autoridad ambiental formula tres cargos contra la empresa.", "en": "The environmental regulator files three charges against the company.", "fuente": "https://www.df.cl/empresas/mineria/los-bronces-cronologia-de-las-fallas-riesgos-y-posibles-sanciones"},
+  {"fecha": "2026-12-19", "tarde": false, "es": "La mayor descarga: falla la bomba de cal, sale ácido sin tratar y el río se pone verde. Se cierran 19 bocatomas de riego.", "en": "The largest discharge: a lime pump fails, untreated acid flows out and the river turns green. 19 irrigation intakes are closed.", "fuente": "https://www.df.cl/empresas/mineria/los-bronces-cronologia-de-las-fallas-riesgos-y-posibles-sanciones"},
+  {"fecha": "2026-12-20", "tarde": false, "es": "La descarga continúa. En la desembocadura, la Armada mide 0,049 mg/L de manganeso en el mar.", "en": "The discharge continues. At the river mouth, the Navy measures 0.049 mg/L of manganese in the sea.", "fuente": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/24/muestras-de-la-armada-descartan-de-momento-alteracion-en-calidad-de-agua-de-la-region-de-valparaiso.shtml"},
+  {"fecha": "2026-12-21", "tarde": false, "es": "La autoridad constata que aún salen unos 10 litros por segundo.", "en": "Inspectors find about 10 liters per second still flowing out.", "fuente": "https://www.df.cl/empresas/mineria/los-bronces-cronologia-de-las-fallas-riesgos-y-posibles-sanciones"},
+  {"fecha": "2026-12-22", "tarde": false, "es": "El manganeso baja a 3,3 mg/L. Termina la simulación marina disponible el 23 por la mañana.", "en": "Manganese drops to 3.3 mg/L. The available marine simulation ends on the morning of the 23rd.", "fuente": "https://www.radiogalactika.cl/los-bronces-el-rio-que-se-volvio-verde-y-las-preguntas-que-llegan-hasta-el-mar/"},
+  {"fecha": "2026-12-24", "tarde": false, "es": "Reabre la primera bocatoma, Mallarauco. Se pide no consumir lechugas regadas con el Mapocho.", "en": "The first intake, Mallarauco, reopens. People are told not to eat lettuce irrigated from the Mapocho.", "fuente": "https://www.portalagrochile.cl/2026/12/25/bocatoma-canal-mallarauco-reabre-lechugas/"},
+  {"fecha": "2026-12-25", "tarde": true, "es": "El Gobierno ordena reabrir todas las bocatomas de riego.", "en": "The government orders all irrigation intakes reopened.", "fuente": "https://www.emol.com/noticias/Nacional/2026/12/25/1220993/gobierno-anuncia-apertura-bocatomas-riego.html"},
+  {"fecha": "2026-12-27", "tarde": false, "es": "Último dato: 0,470 mg/L de manganeso en San Enrique. La captación de agua potable sigue cerrada y la mina, paralizada hasta el 15 de enero.", "en": "Latest reading: 0.470 mg/L of manganese at San Enrique. The drinking water intake remains closed and the mine is halted until 15 January.", "fuente": "https://www.paislobo.cl/2026/12/emergencia-en-los-bronces-abren.html"}
+]
+}

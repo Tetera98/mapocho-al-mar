@@ -1,0 +1,37 @@
+"""Revisa datos.json antes de publicar. Uso: python3 herramientas/validar.py [datos_anterior.json]
+Termina con error si algo no calza. Con el archivo anterior, avisa además de todo dato ya publicado que cambió."""
+import json,re,sys
+from datetime import date,datetime,timedelta,timezone
+from pathlib import Path
+R=Path(__file__).resolve().parents[1];err=[];avi=[]
+d=json.loads((R/'datos.json').read_text('utf8'));hoy=datetime.now(timezone(timedelta(hours=-3))).date()
+def dia(x,q):
+    try: f=date.fromisoformat(x)
+    except Exception: err.append(f'{q}: fecha inválida {x!r}');return None
+    if not date(2026,11,24)<=f<=hoy: err.append(f'{q}: fecha fuera de rango {x}')
+    return f
+corte=dia(d['corte'],'corte')
+for s in ('los_almendros','san_enrique'):
+    ant=None
+    for k,v in sorted(d[s].items()):
+        f=dia(k,s)
+        if isinstance(v,bool) or not isinstance(v,(int,float)) or not 0<v<200: err.append(f'{s} {k}: valor inválido {v!r}');continue
+        if f and corte and f>corte: err.append(f'{s} {k}: posterior al corte')
+        if ant and not .1<v/ant<10: avi.append(f'{s} {k}: salto grande, {ant} a {v} mg/L. Confirmar con dos fuentes')
+        ant=v
+for i,e in enumerate(d['eventos']):
+    f=dia(e.get('fecha',''),f'evento {i}')
+    if f and corte and f>corte: err.append(f'evento {i}: posterior al corte')
+    for k in ('es','en'):
+        x=e.get(k,'')
+        if not 15<=len(x)<=240 or re.search(r'[<>{}]',x): err.append(f'evento {i}: texto {k} vacío, muy largo o con símbolos no permitidos')
+    if not str(e.get('fuente','')).startswith('https://'): err.append(f'evento {i}: falta fuente https')
+if len(sys.argv)>1:
+    a=json.loads(Path(sys.argv[1]).read_text('utf8'))
+    for s in ('los_almendros','san_enrique'):
+        for k,v in a[s].items():
+            if d[s].get(k)!=v: avi.append(f'{s} {k}: cambió un dato publicado, {v} a {d[s].get(k)}')
+    if len(d['eventos'])<len(a['eventos']): avi.append('hay menos eventos que antes')
+for x in avi: print('AVISO',x)
+for x in err: print('ERROR',x)
+print('corte',d['corte'],'·',len(d['los_almendros'])+len(d['san_enrique']),'mediciones ·',len(d['eventos']),'eventos');sys.exit(bool(err))

@@ -25,16 +25,23 @@ Un vínculo no significa que el agua de la llave esté contaminada. Los análisi
 | Mar desde el 23 de diciembre | Escenario propio con la deriva promedio del mes anterior |
 | Comunas por vigilar | Cruce propio, sin mediciones que confirmen un daño |
 
-Datos al 27 de diciembre de 2026. El mapa no se actualiza solo.
+La fecha de corte está en `datos.json`. Cada actualización se propone en un *pull request* y el autor la aprueba antes de publicarla.
 
 ## Archivos
 
 - `index.html`, `mapa.js`, `textos.js`: la página. Todos los textos, en español e inglés, están en `textos.js`.
+- `datos.json`: fecha de corte, mediciones diarias y hechos, cada uno con su fuente. Es el único archivo que cambia en la actualización diaria.
 - `region.json`: comunas, ríos, canales, bocatomas, costa y mar.
 - `relieve.json`: alturas divididas por 5. `mundo.json`: países y Chile.
 - `herramientas/`: programas con que se armaron los datos, como referencia. Requieren descargar antes las fuentes y ajustar las rutas.
 
 Para verlo en tu computador: `python3 -m http.server` en esta carpeta y abre `http://localhost:8000`.
+
+## Actualizar los datos
+
+1. Agrega en `datos.json` la medición o el hecho, con fuente `https://`, y cambia `corte`.
+2. Revisa con `python3 herramientas/validar.py`. Los errores impiden publicar; los avisos piden confirmar.
+3. No reemplaces una medición publicada sin explicar por qué.
 
 ## Fuentes y licencias
 
