@@ -37,10 +37,11 @@
     "Recreation · Metropolitan Park"
    ],
    "texto": [
-    "Parquemet la cerró de forma preventiva el 23 de diciembre, en plena temporada. No encontré su reapertura.",
-    "The parks agency closed it as a precaution on 23 December, in high season. I found no reopening."
+    "Reabrió el 27 de diciembre. Parquemet la había cerrado de forma preventiva el 23, en plena temporada.",
+    "It reopened on 27 December. The parks agency had closed it as a precaution on the 23rd, in high season."
    ],
-   "fuente": "https://www.cooperativa.cl/noticias/pais/ciudades/santiago/dictan-cierres-preventivos-en-tres-parques-de-la-rm-tras-derrame-en-el/2026-12-23/165552.html"
+   "fuente": "https://www.24horas.cl/actualidad/nacional/piscina-tupahue-reabrira-este-domingo-tras-medidas-por-alerta-sanitaria",
+   "fuente2": "https://www.cooperativa.cl/noticias/pais/ciudades/santiago/dictan-cierres-preventivos-en-tres-parques-de-la-rm-tras-derrame-en-el/2026-12-23/165552.html"
   },
   {
    "clase": "T",
@@ -57,10 +58,10 @@
     "Recreation · Santiago"
    ],
    "texto": [
-    "La Municipalidad de Santiago lo cerró de forma preventiva, según se informó el 24 de diciembre. No encontré su reapertura.",
-    "The Municipality of Santiago closed it as a precaution, as reported on 24 December. I found no reopening."
+    "La Municipalidad de Santiago lo cerró de forma preventiva desde el 24 de diciembre. Reabrirá según lo que indique la Dirección General de Aguas; no hay fecha.",
+    "The Municipality of Santiago closed it as a precaution from 24 December. Reopening depends on the national water authority; there is no date."
    ],
-   "fuente": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/24/peligro-rio-contaminado-cierran-preventivamente-parque-de-los-reyes-tras-desastre-de-los-bronces.shtml"
+   "fuente": "https://www.munistgo.cl/cierre-preventivo-del-parque-de-los-reyes-por-emergencia-ambiental-del-rio-mapocho/"
   },
   {
    "clase": "H",
