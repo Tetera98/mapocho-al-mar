@@ -55,6 +55,10 @@ Para verlo en tu computador: `python3 -m http.server` en esta carpeta y abre `ht
 
 Si hay un dato de la empresa y otro de un organismo independiente, se muestran los dos y se dice quién midió cada uno.
 
+Referencias de apoyo: [OMS, manganeso en agua potable](https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/manganese-fact-sheet-2022.pdf), [FAO, calidad del agua para riego](https://www.fao.org/4/t0234e/t0234e06.htm), [Universidad de Chile, Ciencias Agronómicas](https://agronomia.uchile.cl/noticias/248759/descargas-de-los-bronces-al-rio-mapocho-implicancias-para-la-agricultura-) y estudios de la cuenca alta del Mapocho (doi: 10.1016/j.jhydrol.2020.125063, 10.1016/j.scitotenv.2021.147266, 10.1016/j.chemosphere.2020.127318; se consultó el resumen).
+
+Los Almendros: primera muestra de cada día. Diez días (25 de noviembre al 2 de diciembre, 7 y 8 de diciembre) vienen del documento 35 del expediente MP-016-2026 de la SMA, según la extracción de [mapocho_sim](https://github.com/mvillalobosc/mapocho_sim).
+
 ## Actualizar los datos
 
 1. Agrega en `datos.json` la medición o el hecho, con fuente `https://`, y cambia `corte`.
