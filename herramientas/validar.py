@@ -1,4 +1,4 @@
-"""Revisa datos.json, vacios.json, compromisos.json y reportes.json antes de publicar. Uso: python3 herramientas/validar.py [datos_anterior.json]
+"""Revisa datos.json, vacios.json, compromisos.json, reportes.json, areas.json, cambios.json, recuperacion.json y los avisos antes de publicar. Uso: python3 herramientas/validar.py [datos_anterior.json]
 Termina con error si algo no calza. Con el archivo anterior, avisa además de todo dato ya publicado que cambió."""
 import json,re,sys
 from datetime import date,datetime,timedelta,timezone
@@ -55,6 +55,18 @@ for i,a in enumerate(json.loads((R/'areas.json').read_text('utf8'))['areas']):
     if a['clase'] not in 'ABCUD': err.append(f'área {i}: clase desconocida')
     if not a['fuente'].startswith('https://'): err.append(f'área {i}: falta fuente https')
     if any(re.search(r'[<>{}]',x) or not 5<=len(x)<=300 for k in ('nombre','tipo','texto') for x in a[k]): err.append(f'área {i}: texto vacío, muy largo o con símbolos no permitidos')
+N={o['n'] for o in json.loads((R/'region.json').read_text('utf8'))['comunas']};ch=json.loads((R/'cambios.json').read_text('utf8'))['cambios']
+if len({c['id'] for c in ch})<len(ch): err.append('cambios: hay un id repetido')
+for i,c in enumerate(ch):
+    dia(c['fecha'],f'cambio {i}')
+    if c['comunas']!='*' and (not c['comunas'] or set(c['comunas'])-N): err.append(f'cambio {i}: comuna desconocida')
+    if any(re.search(r'[<>{}]',x) or not 10<=len(x)<=260 for x in c['titulo']+c['texto']): err.append(f'cambio {i}: texto vacío, muy largo o con símbolos no permitidos')
+    if f"#cambio-{c['id']}<" not in (R/'avisos.xml').read_text('utf8'): err.append(f"cambio {c['id']}: falta en avisos.xml. Corre herramientas/avisos.py")
+r=json.loads((R/'recuperacion.json').read_text('utf8'));dia(r['corte'],'recuperacion')
+for i,c in enumerate(r['indicadores']):
+    if c['estado'] not in 'PCL': err.append(f'indicador {i}: estado desconocido')
+    if not c['fuente'].startswith('https://'): err.append(f'indicador {i}: falta fuente https')
+    if any(re.search(r'[<>{}]',x) or not 10<=len(x)<=260 for x in c['titulo']+c['texto']): err.append(f'indicador {i}: texto vacío, muy largo o con símbolos no permitidos')
 for x in avi: print('AVISO',x)
 for x in err: print('ERROR',x)
 print('corte',d['corte'],'·',len(d['los_almendros'])+len(d['san_enrique']),'mediciones ·',len(d['eventos']),'eventos');sys.exit(bool(err))

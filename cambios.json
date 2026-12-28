@@ -1,0 +1,53 @@
+{
+ "cambios": [
+  {
+   "id": "2026-12-27-a",
+   "fecha": "2026-12-27",
+   "comunas": "*",
+   "titulo": [
+    "Manganeso en San Enrique: 0,470 mg/L",
+    "Manganese at San Enrique: 0.470 mg/L"
+   ],
+   "texto": [
+    "Primera lectura diaria bajo 0,6 mg/L, la línea que se exige para volver a captar agua potable. La captación sigue cerrada.",
+    "First daily reading below 0.6 mg/L, the level required to resume drinking water intake. The intake remains closed."
+   ]
+  },
+  {
+   "id": "2026-12-27-b",
+   "fecha": "2026-12-27",
+   "comunas": "*",
+   "titulo": [
+    "Primera revisión de lo que falta medir",
+    "First review of what is not measured"
+   ],
+   "texto": [
+    "Se revisaron ocho tipos de medición en 32 comunas. Solo 19 de 149 resultados esperables están publicados y son posteriores al 19 de diciembre.",
+    "Eight types of measurement were reviewed in 32 municipalities. Only 19 of 149 expected results are published and postdate 19 December."
+   ]
+  },
+  {
+   "id": "2026-12-25-a",
+   "fecha": "2026-12-25",
+   "comunas": [
+    "Curacaví",
+    "María Pinto",
+    "Maipú",
+    "Pudahuel",
+    "Padre Hurtado",
+    "Peñaflor",
+    "Talagante",
+    "El Monte",
+    "Melipilla"
+   ],
+   "titulo": [
+    "Se ordena reabrir el riego",
+    "Irrigation ordered to reopen"
+   ],
+   "texto": [
+    "El Gobierno ordenó reabrir todas las bocatomas de riego del Mapocho.",
+    "The government ordered all Mapocho irrigation intakes reopened."
+   ]
+  }
+ ]
+}

@@ -34,7 +34,10 @@ La fecha de corte está en `datos.json`. Cada actualización se propone en un *p
 - `index.html`, `mapa.js`, `textos.js`: la página. Todos los textos, en español e inglés, están en `textos.js`.
 - `datos.json`: fecha de corte, mediciones diarias y hechos, cada uno con su fuente. Cambia en la actualización diaria.
 - `vacios.json`: qué resultados públicos hay por comuna. Estados: `P` publicado y posterior al 19 de diciembre, `V` publicado pero anterior, `M` tomado o informado sin detalle por comuna, `N` no se encontró. `textos` guarda cada estado con su explicación y fuente; `comunas` apunta a esa lista.
-- `extras.js`: buscador y ficha por comuna, historia guiada, antes y después, humedal, reloj de respuestas y reportes.
+- `extras.js`: buscador y ficha por comuna, impresión, historia guiada, antes y después, recuperación, humedal, reloj de respuestas, reportes, avisos, descarga de datos y lectura fácil.
+- `recuperacion.json`: señales de que el río vuelve a su estado anterior. Mismos estados que `compromisos.json`.
+- `cambios.json`: novedades por comuna (`"*"` es para todas). Con ellas se generan `avisos.xml` y `avisos/<comuna>.xml`, en formato Atom.
+- `terreno_m.jpg`, `globo_m.jpg` y `relieve_m.json`: versiones livianas para celular o ahorro de datos.
 - `compromisos.json`: pedidos y anuncios públicos. `P` pendiente, `C` cumplido en parte, `L` cumplido.
 - `areas.json`: áreas protegidas y parques según su relación con el agua. `A` en el recorrido, `B` conectada con la desembocadura, `C` la simulación marina pasa a menos de 4 km, `U` parque urbano con cierres, `D` vecina sin contacto conocido.
 - `reportes.json`: reportes ciudadanos ya revisados: `{"p": [longitud, latitud], "texto": ["español", "inglés"]}`.
@@ -48,7 +51,8 @@ Para verlo en tu computador: `python3 -m http.server` en esta carpeta y abre `ht
 
 1. Agrega en `datos.json` la medición o el hecho, con fuente `https://`, y cambia `corte`.
 2. Revisa con `python3 herramientas/validar.py`. Los errores impiden publicar; los avisos piden confirmar.
-3. No reemplaces una medición publicada sin explicar por qué.
+3. Si el cambio importa a una comuna, agrégalo a `cambios.json` y corre `python3 herramientas/avisos.py`.
+4. No reemplaces una medición publicada sin explicar por qué.
 
 ## Enlaces directos
 
@@ -56,7 +60,11 @@ Para verlo en tu computador: `python3 -m http.server` en esta carpeta y abre `ht
 
 ## Reportes ciudadanos
 
-Llegan como *issues*, que son públicos. Antes de pasar uno a `reportes.json`, confirma lugar, fecha y contenido, y no publiques datos personales. Un reporte no prueba la causa de lo observado.
+Llegan por un formulario de Google que solo ve el autor. Si se vacía `CANAL.form` en `extras.js`, se usan los *issues* de GitHub, que son públicos. Antes de pasar uno a `reportes.json`, confirma lugar, fecha y contenido, y no publiques datos personales. Un reporte no prueba la causa de lo observado.
+
+## Revisión externa
+
+Pendiente. La pauta para especialistas está en [REVISION.md](REVISION.md).
 
 ## Fuentes y licencias
 
@@ -77,7 +85,7 @@ Aránguiz Cádiz, J. M. (2026). *Mapocho al Mar: observatorio ciudadano del derr
 
 ## Seguridad
 
-La página no usa cookies ni analítica, y no pide ni envía datos personales. Sus programas se sirven desde este mismo repositorio, y una política de seguridad de contenido bloquea los de terceros. Lo único externo es la tipografía, de Google Fonts, que recibe la dirección IP del visitante. Para informar una falla, ver [SECURITY.md](SECURITY.md).
+La página no usa cookies ni analítica, y no pide datos personales. La comuna que sigues, el idioma y la lectura fácil se guardan solo en tu navegador. Un reporte sale de la página solo si lo envías en el formulario de Google. Sus programas se sirven desde este mismo repositorio, y una política de seguridad de contenido bloquea los de terceros. Lo único externo es la tipografía, de Google Fonts, que recibe la dirección IP del visitante. Para informar una falla, ver [SECURITY.md](SECURITY.md).
 
 ## Correcciones
 

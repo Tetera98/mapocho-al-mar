@@ -1,0 +1,77 @@
+{
+ "corte": "2026-12-27",
+ "indicadores": [
+  {
+   "estado": "C",
+   "titulo": [
+    "El riego vuelve a funcionar",
+    "Irrigation is working again"
+   ],
+   "texto": [
+    "Se ordenó reabrir las 19 bocatomas entre el 24 y el 26 de diciembre. Faltan resultados recientes en la mayoría de los canales.",
+    "All 19 intakes were ordered reopened between 24 and 26 December. Most canals still lack recent results."
+   ],
+   "fuente": "https://www.gob.cl/reportemapocho/"
+  },
+  {
+   "estado": "P",
+   "titulo": [
+    "El río vuelve a dar agua potable",
+    "The river supplies drinking water again"
+   ],
+   "texto": [
+    "La captación sigue cerrada desde el 1 de diciembre. El suministro continúa con agua del Maipo y de pozos.",
+    "The intake has been closed since 1 December. Supply continues from the Maipo and wells."
+   ],
+   "fuente": "https://www.gob.cl/reportemapocho/"
+  },
+  {
+   "estado": "P",
+   "titulo": [
+    "Se levanta la alerta sanitaria",
+    "The health alert is lifted"
+   ],
+   "texto": [
+    "Rige en toda la Región Metropolitana. No encontré un aviso que la levante.",
+    "It covers the whole Santiago Metropolitan Region. I found no notice lifting it."
+   ],
+   "fuente": "https://elgong.cl/decretan-alerta-sanitaria-y-emergencia-agricola-en-la-region-metropolitana-tras-descarga-de-efluentes-en-el-rio-mapocho/"
+  },
+  {
+   "estado": "P",
+   "titulo": [
+    "Los parques reabren",
+    "The parks reopen"
+   ],
+   "texto": [
+    "El 23 de diciembre cerró el Parque de la Familia y se cerraron las bajadas al río en el Parque Mapocho Río. No encontré su reapertura.",
+    "On 23 December La Familia Park closed and river access was shut at Mapocho Río Park. I found no reopening."
+   ],
+   "fuente": "https://www.pauta.cl/actualidad/2026/12/23/parquemet-adopta-medidas-por-contaminacion-del-rio-mapocho-revisa-los-recintos-afectados.html"
+  },
+  {
+   "estado": "P",
+   "titulo": [
+    "El fondo del río se analiza y está limpio",
+    "The riverbed is tested and clean"
+   ],
+   "texto": [
+    "No encontré resultados publicados de sedimentos.",
+    "I found no published sediment results."
+   ],
+   "fuente": "https://www.latercera.com/nacional/noticia/sma-cita-nuevamente-a-ejecutivos-de-los-bronces-y-agricultores-alertan-por-posibles-perdidas-de-cultivos/"
+  },
+  {
+   "estado": "P",
+   "titulo": [
+    "Vuelve la vida al río",
+    "Life returns to the river"
+   ],
+   "texto": [
+    "No encontré un censo publicado de peces ni de otra fauna después del derrame.",
+    "I found no published survey of fish or other wildlife after the spill."
+   ],
+   "fuente": "https://www.t13.cl/noticia/nacional/derrame-bronces-sernapesca-advierte-posibles-danos-especies-24-12-2026"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+# Pauta de revisión externa
+
+**Estado: pendiente.** Mapocho al Mar lo hizo José Miguel Aránguiz Cádiz con datos públicos, a título personal. Ningún especialista externo lo ha revisado todavía.
+
+## Qué conviene comprobar
+
+| Tema | Qué mirar | Dónde está |
+|---|---|---|
+| Calidad del agua | ¿Es correcto comparar con 0,2 mg/L (norma de riego), 0,6 mg/L (exigencia para volver a captar) y 0,64 mg/L (mediana de 2026 antes del derrame)? | «El río antes y después», «¿Se está recuperando?» |
+| Series de manganeso | ¿Son comparables Los Almendros y San Enrique? Hoy se dibujan juntas, con distinta marca y una advertencia. | `datos.json` |
+| Color del río | La medición de Los Almendros se traslada aguas abajo a 4,7 km/h, sin dilución ni sedimentación. ¿Es aceptable como estimación visual? | `mapa.js`, función `tinte` |
+| Mar hasta el 23 de diciembre | ¿Se representa bien la mediana de 100 corridas de mapocho_sim? Se omiten las tres filas del borde norte por acumulación artificial. | `region.json`, `mapa.js`, función `mar` |
+| Mar después del 23 de diciembre | Escenario propio con la deriva media del mes anterior. ¿Es razonable mostrarlo o conviene quitarlo? | `herramientas/mar.py` |
+| Comunas | ¿Es correcta la separación entre vínculo directo, indirecto, por vigilar y medida regional? | `region.json`, campo `c` |
+| Áreas protegidas | ¿Falta alguna? ¿Es correcta su relación con el agua? | `areas.json` |
+| Aves y humedal | Especies, rutas migratorias esquemáticas y recomendaciones al visitar. | «El humedal y sus aves» |
+| Salud | ¿Son prudentes y claras las recomendaciones de cada ficha? | `extras.js`, función `ficha` |
+| Qué falta medir | ¿Hay resultados públicos que no encontré? | `vacios.json` |
+
+## Límites conocidos
+
+- La serie diaria cambia de punto el 23 de diciembre.
+- El valor del 25 de noviembre en el color del río es una estimación, no una medición.
+- El relieve del borde sur poniente, la costa norte y el borde norte es más grueso.
+- «No encontré» describe una búsqueda, no prueba que la medición no exista.
+
+## Cómo enviar observaciones
+
+Abre un [*issue*](https://github.com/Tetera98/mapocho-al-mar/issues) con el tema, el problema y, si existe, la fuente. Los *issues* son públicos. Cada observación aceptada se corrige y se registra en el historial del repositorio.
+
+El nombre o la institución de quien revise se publica solo con su autorización escrita. Revisar no implica respaldar el proyecto.
