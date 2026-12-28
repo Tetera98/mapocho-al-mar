@@ -61,6 +61,19 @@
     "El manganeso ahora se muestra con la serie oficial de San Enrique, diaria desde el 25 de noviembre. El 24 de diciembre se corrige de 0,795 a 0,83 mg/L.",
     "Manganese now uses the official San Enrique series, daily since 25 November. The 24 December value is corrected from 0.795 to 0.83 mg/L."
    ]
+  },
+  {
+   "id": "2026-12-28-b",
+   "fecha": "2026-12-28",
+   "comunas": "*",
+   "titulo": [
+    "Manganeso en San Enrique: 0,391 mg/L",
+    "Manganese at San Enrique: 0.391 mg/L"
+   ],
+   "texto": [
+    "Baja desde 0,470 del día anterior. Aún es casi el doble de la norma de riego, de 0,2. El Gobierno recomienda evitar el contacto con el río y los canales.",
+    "Down from 0.470 the day before. It is still almost twice the irrigation standard of 0.2. The government advises avoiding contact with the river and canals."
+   ]
   }
  ]
 }

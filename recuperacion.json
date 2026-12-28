@@ -1,5 +1,5 @@
 {
- "corte": "2026-12-27",
+ "corte": "2026-12-28",
  "indicadores": [
   {
    "estado": "C",
@@ -56,10 +56,10 @@
     "The riverbed is tested and clean"
    ],
    "texto": [
-    "No encontré resultados publicados de sedimentos.",
-    "I found no published sediment results."
+    "El 21 de diciembre se tomaron muestras de sedimentos en diez puntos definidos por la autoridad sanitaria. No encontré resultados publicados.",
+    "On 21 December sediment was sampled at ten points chosen by the health authority. I found no published results."
    ],
-   "fuente": "https://mma.gob.cl/ministerio-del-medio-ambiente-anuncia-tres-nuevas-medidas-para-evaluar-los-impactos-ambientales-de-las-descargas-del-proyecto-los-bronces-de-anglo-american-sur-s-a/"
+   "fuente": "https://www.ispch.gob.cl/noticia/isp-aporta-sus-capacidades-tecnicas-y-analiticas-ante-la-contingencia-del-rio-mapocho/"
   },
   {
    "estado": "P",
