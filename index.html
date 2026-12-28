@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="es"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mapocho al Mar</title>
 <meta name="claude:search" content="Mapa 3D interactivo, en español e inglés, del derrame de la mina Los Bronces en Chile: parte en el globo terráqueo, baja a Chile y sigue el agua desde los Andes por el Mapocho y el Maipo hasta el Pacífico. Se ven las comunas vinculadas, los canales de riego y una línea de tiempo con el avance en el mar. Se puede girar, reproducir, cambiar capas y tocar cada comuna..">
 <meta name="description" content="El derrame de Los Bronces, de los Andes al Pacífico, comuna por comuna y día a día.">
 <meta property="og:title" content="Mapocho al Mar"><meta property="og:description" content="El derrame de Los Bronces, de los Andes al Pacífico, comuna por comuna y día a día. Español / English."><meta property="og:image" content="https://tetera98.github.io/mapocho-al-mar/portada.png"><meta property="og:url" content="https://tetera98.github.io/mapocho-al-mar/"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
-<meta name="author" content="José Miguel Aránguiz Cádiz">
+<meta name="author" content="José Miguel Aránguiz Cádiz"><meta name="copyright" content="© 2026 José Miguel Aránguiz Cádiz. GPL-3.0-or-later, con atribución"><link rel="license" href="https://www.gnu.org/licenses/gpl-3.0.html"><meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="artifact-thumbnail" href="portada.png">
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -26,15 +26,22 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 380px;height:100%}
 #map>canvas{position:absolute;inset:0;display:block;width:100%;height:100%;cursor:grab;transition:opacity .35s}#map>canvas:active{cursor:grabbing}
 #labs{position:absolute;inset:0;pointer-events:none;overflow:hidden}
 #labs span{position:absolute;left:0;top:0;white-space:nowrap;font-size:13px;font-weight:600;color:#13242e;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 5px #fff}
-#labs .r{color:#0b4f94;font-weight:800;font-style:italic}#labs .s{color:#05633a;font-weight:800;font-style:italic}#labs .m{background:#13242e;color:#fff;text-shadow:none;padding:2px 7px;border-radius:3px}
+#labs .r{color:#0b4f94;font-weight:800;font-style:italic}#labs .s{color:#05633a;font-weight:800;font-style:italic}#labs .m{height:28px;line-height:26px;padding:0 13px;border-radius:14px;color:#fff;text-shadow:none;background:rgba(12,30,40,.74);border:1px solid rgba(255,255,255,.3);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 6px 18px rgba(4,18,28,.28)}
+#labs .m::after{content:"";position:absolute;left:50%;top:27px;width:1.5px;height:19px;margin-left:-.75px;background:linear-gradient(rgba(255,255,255,.95),#ff6a48)}
+#labs .m b{position:absolute;left:50%;top:45px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#fff;border:3px solid #ff3d24;box-shadow:0 0 0 1.5px rgba(255,255,255,.85),0 0 12px rgba(255,70,40,.9)}
+#labs .m b::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:2px solid #ff5a3c;animation:pulso 2.4s ease-out infinite}
+@keyframes pulso{from{transform:scale(1);opacity:.9}to{transform:scale(3.6);opacity:0}}
+#loc .pu{transform-box:fill-box;transform-origin:center;animation:late 2.4s ease-in-out infinite}@keyframes late{50%{transform:scale(1.5);opacity:.12}}
+.noche{background:radial-gradient(circle at 42% 38%,#12324a,#081a2a 52%,#040d17)}
+.noche #labs span:not(.m){color:#dcecf2;text-shadow:0 1px 6px rgba(2,12,20,.85)}.noche #labs .o{color:#8fc6e2;opacity:.85;font-weight:400}.noche #labs .p{color:#c3d6dc}.noche #cams .b{background:rgba(14,36,50,.6);border-color:rgba(255,255,255,.2);color:#e8f3f6}.noche #cams .b[aria-pressed=true]{background:#fff;color:#0b2030}.noche #labs .k{font-size:19px;font-weight:800;color:#fff}
 #labs .o{font-size:17px;font-style:italic;color:#0b4f94}#labs .p{color:#48565a;font-weight:400}#labs .on{background:#fff;padding:1px 6px;border-radius:3px;font-weight:800;text-shadow:none}
-#cams{position:absolute;left:12px;right:12px;top:12px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}#cams .b{flex:none}
+#cams{position:absolute;left:12px;right:12px;top:12px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}#cams .b{flex:none;border-radius:22px;padding:8px 16px;border-color:light-dark(rgba(19,36,46,.14),rgba(255,255,255,.18));background:light-dark(rgba(251,251,242,.84),rgba(14,32,42,.74));-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}#cams .b[aria-pressed=true]{background:var(--on)}
 #msg{position:absolute;inset:0;display:grid;place-items:center;font-weight:600;text-align:center;padding:24px}
 #tip{position:absolute;left:0;top:0;pointer-events:none;background:#13242e;color:#fff;padding:5px 9px;border-radius:4px;font-size:14px;max-width:240px;display:none}
-#loc{position:absolute;right:12px;bottom:12px;width:62px;padding:7px 5px;border:1px solid var(--line);background:var(--panel);border-radius:4px;cursor:pointer;display:block}#loc svg{display:block;width:100%;height:auto}
-#cap{position:absolute;left:12px;bottom:12px;max-width:min(430px,calc(100% - 100px));background:var(--panel);border-radius:4px;padding:12px 14px;font-size:15px}
+#loc{position:absolute;right:12px;bottom:12px;width:58px;padding:9px 5px;border:1px solid light-dark(rgba(19,36,46,.14),rgba(255,255,255,.18));background:light-dark(rgba(251,251,242,.84),rgba(14,32,42,.74));-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:14px;cursor:pointer;display:block}#loc svg{display:block;width:100%;height:auto}
+#cap{position:absolute;left:12px;bottom:12px;max-width:min(430px,calc(100% - 100px));background:rgba(10,28,40,.62);color:#eef6f8;border:1px solid rgba(255,255,255,.18);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-radius:14px;padding:14px 17px;font-size:15px}
 #cap b{display:block;font-size:18px;font-weight:800;line-height:1.15;margin-bottom:4px}
-#mk{position:absolute;left:12px;bottom:12px;background:var(--panel);border-radius:4px;padding:9px 12px;font-size:13px;display:grid;gap:4px;max-width:250px}#mk div{display:flex;gap:8px;align-items:center;line-height:1.2}#mk i{width:20px;height:12px;flex:none;border-radius:2px}
+#mk{position:absolute;left:12px;bottom:12px;background:light-dark(rgba(251,251,242,.88),rgba(14,32,42,.78));border-radius:12px;padding:10px 13px;font-size:13px;display:grid;gap:4px;max-width:250px}#mk div{display:flex;gap:8px;align-items:center;line-height:1.2}#mk i{width:20px;height:12px;flex:none;border-radius:2px}
 #tm{background:var(--panel);border-top:1px solid var(--line);padding:10px 14px 8px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center}
 #play{width:52px;height:52px;padding:0;border-radius:50%;display:grid;place-items:center;background:var(--on);color:var(--onink)}#play svg{width:20px;height:20px;fill:currentColor}
 #dia{font-size:21px;font-weight:800;line-height:1.1}#dia small{font-size:13px;font-weight:600;background:#13242e;color:#fff;border-radius:3px;padding:2px 7px;margin-left:8px;vertical-align:3px;white-space:nowrap}
@@ -82,9 +89,9 @@ input[type=checkbox]{width:20px;height:20px;flex:none;accent-color:var(--rio)}#e
 <button class="b" id="reset" data-i="reset" style="margin-top:12px;width:100%"></button></section>
 <details><summary data-i="metT"></summary><ul data-i="met"></ul></details>
 <details><summary data-i="fueT"></summary><ul data-i="fue"></ul></details>
-<p style="margin-top:18px;font-weight:600;font-size:15px" data-i="autor"></p><p class="hint" data-i="aviso"></p>
+<p style="margin-top:18px;font-weight:600;font-size:15px" data-i="autor"></p><p class="hint" data-i="aviso"></p><details><summary data-i="derT"></summary><div data-i="der"></div></details>
 </aside></main>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="lib/three.min.js"></script>
+<script src="lib/OrbitControls.js"></script>
 <script src="textos.js"></script><script src="mapa.js"></script>
 </body></html>

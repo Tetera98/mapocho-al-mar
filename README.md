@@ -41,10 +41,20 @@ Para verlo en tu computador: `python3 -m http.server` en esta carpeta y abre `ht
 - Simulación marina, canales y trazado de ríos: [mapocho_sim](https://github.com/miguelcarcamov/mapocho_sim), de M. Cárcamo, M. Villalobos y J. Álvarez (USACH), GPL-3.0-or-later. Canales originales: Comisión Nacional de Riego.
 - Ríos: © colaboradores de OpenStreetMap, [ODbL](https://www.openstreetmap.org/copyright).
 - Relieve y ríos menores: [mapochoverde-web](https://github.com/vaiciant/mapochoverde-web) y [visor-cuenca-maipo](https://github.com/fmirandaa68/visor-cuenca-maipo), a partir de Terrain Tiles (Mapzen, AWS); el resto, UIT-R P.1511.
-- Comunas: Biblioteca del Congreso Nacional, vía [chile-geojson](https://github.com/caracena/chile-geojson). Costa: GSHHG. Países: Natural Earth.
+- Comunas: Biblioteca del Congreso Nacional, vía [chile-geojson](https://github.com/caracena/chile-geojson). Costa: GSHHG. Países: Natural Earth. Relieve del globo: UIT-R P.1511. Motor 3D: [three.js r128](lib/LICENSE-three.txt) (MIT).
 - Prensa y organismos: enlazados en el panel, en "Fuentes y límites".
 
-El código de este repositorio se publica bajo [GPL-3.0](LICENSE). Los datos conservan las condiciones de su fuente.
+## Derechos
+
+© 2026 José Miguel Aránguiz Cádiz. El diseño, los textos, la clasificación de comunas y el código propios se publican bajo [GPL-3.0 o posterior](LICENSE), con los [términos adicionales de atribución](NOTICE.md). Los datos de terceros conservan las condiciones de su fuente.
+
+## Cómo citar
+
+Aránguiz Cádiz, J. M. (2026). *Mapocho al Mar: observatorio ciudadano del derrame* [mapa interactivo]. https://tetera98.github.io/mapocho-al-mar/
+
+## Seguridad
+
+La página no usa cookies ni analítica, y no pide ni envía datos personales. Sus programas se sirven desde este mismo repositorio, y una política de seguridad de contenido bloquea los de terceros. Lo único externo es la tipografía, de Google Fonts, que recibe la dirección IP del visitante. Para informar una falla, ver [SECURITY.md](SECURITY.md).
 
 ## Correcciones
 
