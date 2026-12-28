@@ -1,0 +1,325 @@
+{
+ "corte": "2026-12-27",
+ "areas": [
+  {
+   "clase": "A",
+   "p": [
+    -70.727,
+    -33.4135
+   ],
+   "nombre": [
+    "Humedal Urbano Río Mapocho",
+    "Mapocho River Urban Wetland"
+   ],
+   "tipo": [
+    "Pública · 647 ha · reconocida en 2025",
+    "Public · 647 ha · recognized in 2025"
+   ],
+   "texto": [
+    "Protege casi todo el cauce entre Lo Barnechea y Padre Hurtado, en 13 comunas. Es el mismo río por donde bajó el derrame. Se registraron 83 especies de fauna.",
+    "It protects almost the entire riverbed from Lo Barnechea to Padre Hurtado, in 13 municipalities. It is the same river the spill traveled down. 83 animal species were recorded."
+   ],
+   "fuente": "https://mma.gob.cl/declaran-humedal-urbano-a-toda-la-extension-del-rio-mapocho-desde-lo-barnechea-hasta-padre-hurtado-en-la-rm/"
+  },
+  {
+   "clase": "A",
+   "p": [
+    -70.8165,
+    -33.4967
+   ],
+   "nombre": [
+    "Biocorredor El Trebal",
+    "El Trebal Biocorridor"
+   ],
+   "tipo": [
+    "Iniciativa ciudadana · Maipú y Padre Hurtado",
+    "Citizen initiative · Maipú and Padre Hurtado"
+   ],
+   "texto": [
+    "Vecinos cuidan desde 2020 este tramo de río, laguna y cerros. La ribera forma parte del humedal urbano. No encontré análisis publicados de la laguna.",
+    "Neighbors have cared for this stretch of river, lagoon and hills since 2020. The riverbank is part of the urban wetland. I found no published tests of the lagoon."
+   ],
+   "fuente": "https://forjadoresambientales.mma.gob.cl/club/biocorredor-mapocho-el-trebal/"
+  },
+  {
+   "clase": "A",
+   "p": [
+    -70.9227,
+    -33.6161
+   ],
+   "nombre": [
+    "Humedal Urbano El Trapiche",
+    "El Trapiche Urban Wetland"
+   ],
+   "tipo": [
+    "Pública · 339 ha · reconocida en 2021",
+    "Public · 339 ha · recognized in 2021"
+   ],
+   "texto": [
+    "Incluye la reserva natural municipal de Peñaflor y las dos riberas del Mapocho. No encontré resultados de metales de este humedal.",
+    "It includes Peñaflor's municipal nature reserve and both banks of the Mapocho. I found no metal results for this wetland."
+   ],
+   "fuente": "https://penaflor.cl/humedal-parque-el-trapiche-es-declarado-como-humedal-urbano-por-el-ministerio-de-medio-ambiente-339-hectareas-quedan-protegidas/"
+  },
+  {
+   "clase": "A",
+   "p": [
+    -70.992,
+    -33.6899
+   ],
+   "nombre": [
+    "Humedal Urbano Mapocho, El Monte y Talagante",
+    "Mapocho Urban Wetland, El Monte and Talagante"
+   ],
+   "tipo": [
+    "Pública · cerca de 695 ha · reconocida en 2021",
+    "Public · about 695 ha · recognized in 2021"
+   ],
+   "texto": [
+    "Aquí se confirmaron peces muertos, en el sector La Patera. No hay una causa oficial publicada.",
+    "Dead fish were confirmed here, in the La Patera area. No official cause has been published."
+   ],
+   "fuente": "https://es.wikipedia.org/wiki/R%C3%ADo_Mapocho"
+  },
+  {
+   "clase": "A",
+   "p": [
+    -71.622,
+    -33.632
+   ],
+   "nombre": [
+    "Santuario Humedal Río Maipo",
+    "Maipo River Wetland Sanctuary"
+   ],
+   "tipo": [
+    "Santuario · 60 ha · 2020 · administra Fundación Cosmos",
+    "Sanctuary · 60 ha · 2020 · run by Fundación Cosmos"
+   ],
+   "texto": [
+    "Más de 180 especies de aves. Se anunciaron muestras de agua y sedimentos; no encontré los resultados.",
+    "More than 180 bird species. Water and sediment sampling was announced; I found no results."
+   ],
+   "fuente": "https://www.theclinic.cl/2026/12/23/derrames-de-los-bronces-amenazan-al-humedal-rio-maipo-investigan-posibles-danos-en-santuario-con-mas-de-180-especies-de-aves/"
+  },
+  {
+   "clase": "B",
+   "p": [
+    -71.619,
+    -33.606
+   ],
+   "nombre": [
+    "Humedal Urbano Ojos de Mar",
+    "Ojos de Mar Urban Wetland"
+   ],
+   "tipo": [
+    "Pública · San Antonio · 2024, con límites en revisión",
+    "Public · San Antonio · 2024, boundaries under review"
+   ],
+   "texto": [
+    "Tres lagunas de Llolleo conectadas con la desembocadura del Maipo. Un tribunal ordenó revisar sus límites. No encontré análisis publicados.",
+    "Three lagoons in Llolleo connected to the mouth of the Maipo. A court ordered its boundaries reviewed. I found no published tests."
+   ],
+   "fuente": "https://g5noticias.cl/?p=799691"
+  },
+  {
+   "clase": "C",
+   "p": [
+    -71.7,
+    -33.755
+   ],
+   "nombre": [
+    "Reserva Nacional El Yali",
+    "El Yali National Reserve"
+   ],
+   "tipo": [
+    "Pública · 520 ha · 1996 · sitio Ramsar · CONAF",
+    "Public · 520 ha · 1996 · Ramsar site · CONAF"
+   ],
+   "texto": [
+    "Humedal de importancia internacional, al sur de la desembocadura. La simulación pasó cerca a comienzos de diciembre. No encontré mediciones.",
+    "A wetland of international importance south of the river mouth. The simulation passed nearby in early December. I found no measurements."
+   ],
+   "fuente": "https://es.mongabay.com/2021/02/humedal-en-chile-por-que-el-yali-cuna-de-las-aves-esta-contaminado-y-seco/"
+  },
+  {
+   "clase": "C",
+   "p": [
+    -71.634,
+    -33.502
+   ],
+   "nombre": [
+    "Área Marina Protegida Las Cruces",
+    "Las Cruces Marine Protected Area"
+   ],
+   "tipo": [
+    "Marina · El Tabo · 2005 · Universidad Católica",
+    "Marine · El Tabo · 2005 · Universidad Católica"
+   ],
+   "texto": [
+    "Sin pesca desde hace cuatro décadas, y base de la estación que vigila esta costa. La simulación llega cerca el 8 de diciembre. No encontré resultados de metales.",
+    "No fishing for four decades, and home to the station that monitors this coast. The simulation gets close on 8 December. I found no metal results."
+   ],
+   "fuente": "https://www.uc.cl/noticias/estacion-costera/"
+  },
+  {
+   "clase": "C",
+   "p": [
+    -71.688,
+    -33.36
+   ],
+   "nombre": [
+    "Santuario Islote Pájaros Niños",
+    "Pájaros Niños Islet Sanctuary"
+   ],
+   "tipo": [
+    "Santuario · Algarrobo · 6 ha · 1978",
+    "Sanctuary · Algarrobo · 6 ha · 1978"
+   ],
+   "texto": [
+    "Protege al pingüino de Humboldt y otras aves. La simulación llega cerca el 11 de diciembre, muy diluida. No encontré mediciones.",
+    "It protects Humboldt penguins and other birds. The simulation gets close on 11 December, very diluted. I found no measurements."
+   ],
+   "fuente": "https://es.wikipedia.org/wiki/Islote_P%C3%A1jaros_Ni%C3%B1os"
+  },
+  {
+   "clase": "C",
+   "p": [
+    -71.66,
+    -33.285
+   ],
+   "nombre": [
+    "Santuarios de Tunquén",
+    "Tunquén Sanctuaries"
+   ],
+   "tipo": [
+    "Tres santuarios · Algarrobo y Casablanca · uno de impulso privado",
+    "Three sanctuaries · Algarrobo and Casablanca · one privately promoted"
+   ],
+   "texto": [
+    "Humedal, dunas y playa: 96, 144 y 41 ha. El del sur lo impulsó un condominio. La simulación llega cerca el 12 de diciembre, muy diluida. No encontré mediciones.",
+    "Wetland, dunes and beach: 96, 144 and 41 ha. The southern one was promoted by a condominium. The simulation gets close on 12 December, very diluted. I found no measurements."
+   ],
+   "fuente": "https://www.monumentos.gob.cl/monumentos/santuarios-de-la-naturaleza/playa-tunquen-quebrada-seca"
+  },
+  {
+   "clase": "U",
+   "p": [
+    -70.69,
+    -33.4165
+   ],
+   "nombre": [
+    "Parque de la Familia",
+    "La Familia Park"
+   ],
+   "tipo": [
+    "Parque público · Quinta Normal",
+    "Public park · Quinta Normal"
+   ],
+   "texto": [
+    "Parquemet lo cerró por completo el 23 de diciembre mientras se hacen mediciones. No es un área protegida.",
+    "The parks agency closed it entirely on 23 December while measurements are taken. It is not a protected area."
+   ],
+   "fuente": "https://www.pauta.cl/actualidad/2026/12/23/parquemet-adopta-medidas-por-contaminacion-del-rio-mapocho-revisa-los-recintos-afectados.html"
+  },
+  {
+   "clase": "U",
+   "p": [
+    -70.755,
+    -33.4137
+   ],
+   "nombre": [
+    "Parque Mapocho Río",
+    "Mapocho Río Park"
+   ],
+   "tipo": [
+    "Parque público · ribera del Mapocho",
+    "Public park · Mapocho riverbank"
+   ],
+   "texto": [
+    "Se cerraron las dos bajadas al río el 23 de diciembre. No es un área protegida.",
+    "Its two access points to the river were closed on 23 December. It is not a protected area."
+   ],
+   "fuente": "https://www.pauta.cl/actualidad/2026/12/23/parquemet-adopta-medidas-por-contaminacion-del-rio-mapocho-revisa-los-recintos-afectados.html"
+  },
+  {
+   "clase": "D",
+   "p": [
+    -70.43,
+    -33.2
+   ],
+   "nombre": [
+    "Santuario Los Nogales",
+    "Los Nogales Sanctuary"
+   ],
+   "tipo": [
+    "Privada · 11.025 ha · 1973 · Anglo American Sur",
+    "Private · 11,025 ha · 1973 · Anglo American Sur"
+   ],
+   "texto": [
+    "Queda en el valle vecino y contiene ductos e instalaciones de la mina. La empresa pidió en junio cambiar su categoría; no hay decisión final. No encontré que el derrame lo tocara.",
+    "It lies in the neighboring valley and holds pipelines and facilities of the mine. In June the company asked to change its category; there is no final decision. I found no sign the spill reached it."
+   ],
+   "fuente": "https://www.ex-ante.cl/nacional/toledo-solicitud-de-anglo-american-derrame/"
+  },
+  {
+   "clase": "D",
+   "p": [
+    -70.27,
+    -33.27
+   ],
+   "nombre": [
+    "Santuario Yerba Loca",
+    "Yerba Loca Sanctuary"
+   ],
+   "tipo": [
+    "Santuario · 39.029 ha · 1973 · Municipalidad de Lo Barnechea",
+    "Sanctuary · 39,029 ha · 1973 · Lo Barnechea municipality"
+   ],
+   "texto": [
+    "Su estero nace aparte y se une al San Francisco más abajo de la mina. No recibió el derrame, según el recorrido del agua.",
+    "Its creek rises separately and joins the San Francisco below the mine. Going by the water's path, it did not receive the spill."
+   ],
+   "fuente": "https://biodiversidadrm.mma.gob.cl/ecosistemas-terrestre/areas-protegidas/"
+  },
+  {
+   "clase": "D",
+   "p": [
+    -71.607,
+    -33.505
+   ],
+   "nombre": [
+    "Santuario Laguna El Peral",
+    "El Peral Lagoon Sanctuary"
+   ],
+   "tipo": [
+    "Santuario · El Tabo · 1975 · CONAF",
+    "Sanctuary · El Tabo · 1975 · CONAF"
+   ],
+   "texto": [
+    "Laguna de agua dulce separada del mar por dunas. No tiene una conexión conocida con el derrame.",
+    "A freshwater lagoon separated from the sea by dunes. It has no known connection to the spill."
+   ],
+   "fuente": "https://simbio.mma.gob.cl/CbaAP/Details/1037"
+  },
+  {
+   "clase": "D",
+   "p": [
+    -71.68,
+    -33.443
+   ],
+   "nombre": [
+    "Santuario Quebrada de Córdova",
+    "Córdova Ravine Sanctuary"
+   ],
+   "tipo": [
+    "Santuario · El Tabo y El Quisco · 137 ha · 2017",
+    "Sanctuary · El Tabo and El Quisco · 137 ha · 2017"
+   ],
+   "texto": [
+    "Quebrada con bosque y agua propia que baja al mar. No recibe agua del Maipo.",
+    "A wooded ravine with its own water flowing to the sea. It receives no water from the Maipo."
+   ],
+   "fuente": "https://es.wikipedia.org/wiki/Litoral_Poeta_de_las_Artes"
+  }
+ ]
+}

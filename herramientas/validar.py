@@ -51,6 +51,10 @@ for i,c in enumerate(k['compromisos']):
 for i,c in enumerate(json.loads((R/'reportes.json').read_text('utf8'))['reportes']):
     if not(len(c['p'])==2 and -73<c['p'][0]<-69 and -35<c['p'][1]<-32): err.append(f'reporte {i}: punto fuera del mapa')
     if any(re.search(r'[<>{}]',x) or not 5<=len(x)<=60 for x in c['texto']): err.append(f'reporte {i}: texto vacío, muy largo o con símbolos no permitidos')
+for i,a in enumerate(json.loads((R/'areas.json').read_text('utf8'))['areas']):
+    if a['clase'] not in 'ABCUD': err.append(f'área {i}: clase desconocida')
+    if not a['fuente'].startswith('https://'): err.append(f'área {i}: falta fuente https')
+    if any(re.search(r'[<>{}]',x) or not 5<=len(x)<=300 for k in ('nombre','tipo','texto') for x in a[k]): err.append(f'área {i}: texto vacío, muy largo o con símbolos no permitidos')
 for x in avi: print('AVISO',x)
 for x in err: print('ERROR',x)
 print('corte',d['corte'],'·',len(d['los_almendros'])+len(d['san_enrique']),'mediciones ·',len(d['eventos']),'eventos');sys.exit(bool(err))
