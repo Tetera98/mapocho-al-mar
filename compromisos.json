@@ -1,5 +1,5 @@
 {
- "corte": "2026-12-27",
+ "corte": "2026-12-28",
  "compromisos": [
   {
    "fecha": "2026-12-15",
@@ -38,10 +38,10 @@
     "Investigate the government's actions"
    ],
    "texto": [
-    "La Cámara creó una comisión investigadora con 60 días para entregar su informe.",
-    "The Chamber of Deputies created an investigative commission with 60 days to report."
+    "La comisión investigadora de la Cámara se constituyó el 23 de diciembre y citó a sus primeros invitados para el 28. Tiene 60 días para reunir antecedentes. No encontré su informe.",
+    "The Chamber of Deputies' investigative commission was set up on 23 December and called its first guests for the 28th. It has 60 days to gather information. I found no report."
    ],
-   "fuente": "https://www.cnnchile.com/pais/camara-aprueba-por-unanimidad-comision-investigadora-por-emergencia-ambiental-en-los-bronces/"
+   "fuente": "https://www.camara.cl/cms/2026/12/24/los-bronces-se-constituyo-comision-investigadora-y-definio-primeros-invitados/"
   },
   {
    "fecha": "2026-12-21",
@@ -126,6 +126,20 @@
     "The fisheries service said it would. I found no official cause."
    ],
    "fuente": "https://www.t13.cl/noticia/nacional/derrame-bronces-sernapesca-advierte-posibles-danos-especies-24-12-2026"
+  },
+  {
+   "fecha": "2026-12-24",
+   "estado": "P",
+   "vence": "",
+   "titulo": [
+    "Muestrear agua, sedimentos, suelo y cultivos por orden del tribunal",
+    "Sample water, sediment, soil and crops under court order"
+   ],
+   "texto": [
+    "El Segundo Tribunal Ambiental fijó 5 días hábiles para las primeras muestras y pidió vigilar también los organismos acuáticos. No encontré resultados.",
+    "The Second Environmental Court set 5 working days for the first samples and also required monitoring of aquatic life. I found no results."
+   ],
+   "fuente": "https://www.redimin.cl/los-bronces-tribunal-prohibe-descargas-de-dos-piscinas-y-ordena-monitorear-el-mapocho"
   },
   {
    "fecha": "2026-12-25",
