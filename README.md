@@ -4,7 +4,7 @@ Observatorio ciudadano en 3D del derrame de la mina Los Bronces (Chile, 2026): d
 
 **Ver el mapa:** https://tetera98.github.io/mapocho-al-mar/
 
-Creado por [José Miguel Aránguiz Cádiz](https://github.com/Tetera98), a título personal. No es una fuente oficial ni reemplaza los avisos de las autoridades de salud.
+Un aporte de The Hidden Chile SpA, creado por [José Miguel Aránguiz Cádiz](https://github.com/Tetera98). No representa a ninguna universidad ni organismo público. No es una fuente oficial ni reemplaza los avisos de las autoridades de salud.
 
 ## Qué muestra
 
@@ -13,6 +13,9 @@ Creado por [José Miguel Aránguiz Cádiz](https://github.com/Tetera98), a títu
 - Línea de tiempo del 25 de noviembre de 2026 al 7 de enero de 2027.
 - Qué falta medir: ocho tipos de medición en 32 comunas, con su fuente y una solicitud de transparencia lista para copiar.
 - El mar, separando medición, simulación y escenario.
+- Áreas protegidas y parques, con su contorno y su relación con el agua.
+- Ecosistemas: por dónde pasó el agua, qué se midió y qué podría pasar en semanas, años y décadas.
+- Turismo: atractivos oficiales cerca del río y la costa, balnearios históricos y cierres.
 
 Un vínculo no significa que el agua de la llave esté contaminada. Los análisis publicados cumplen la norma chilena.
 
@@ -26,6 +29,8 @@ Un vínculo no significa que el agua de la llave esté contaminada. Los análisi
 | Mar desde el 23 de diciembre | Escenario propio con la deriva promedio del mes anterior |
 | Qué falta medir | Revisión propia de fuentes públicas. «No encontré» no prueba que la medición no exista |
 | Comunas por vigilar | Cruce propio, sin mediciones que confirmen un daño |
+| Zona de impacto en ecosistemas | Franja referencial propia. Los plazos son posibilidades, según casos estudiados en otros ríos; no son un pronóstico |
+| Atractivos turísticos | Registro de Sernatur, versión 2020. No indica si hoy están abiertos |
 
 La fecha de corte está en `datos.json`. Cada actualización se propone en un *pull request* y el autor la aprueba antes de publicarla.
 
@@ -40,6 +45,10 @@ La fecha de corte está en `datos.json`. Cada actualización se propone en un *p
 - `terreno_m.jpg`, `globo_m.jpg` y `relieve_m.json`: versiones livianas para celular o ahorro de datos.
 - `compromisos.json`: pedidos y anuncios públicos. `P` pendiente, `C` cumplido en parte, `L` cumplido.
 - `areas.json`: áreas protegidas y parques según su relación con el agua. `A` en el recorrido, `B` conectada con la desembocadura, `C` la simulación marina pasa a menos de 4 km, `U` parque urbano con cierres, `D` vecina sin contacto conocido.
+- `zonas.json`: contornos simplificados de las áreas de `areas.json` y una franja a su alrededor.
+- `ecos.json`: siete ecosistemas, con su zona, lo medido, tres plazos y sus fuentes; y observaciones de iNaturalist de 2025 y 2026.
+- `turismo.json`: atractivos de Sernatur: nombre, comuna, grupo (`S` naturaleza, `Q` cultura), jerarquía, longitud y latitud.
+- `vida.json`: cierres y reaperturas (`T`) y balnearios históricos (`H`).
 - `reportes.json`: reportes ciudadanos ya revisados: `{"p": [longitud, latitud], "texto": ["español", "inglés"]}`.
 - `region.json`: comunas, ríos, canales, bocatomas, costa y mar.
 - `relieve.json`: alturas divididas por 5. `terreno.jpg`, `entorno.jpg` y `entorno.json`: imagen del relieve y contexto hasta el horizonte. `mundo.json`: países y Chile.
@@ -87,6 +96,9 @@ Pendiente. La pauta para especialistas está en [REVISION.md](REVISION.md).
 - Ríos: © colaboradores de OpenStreetMap, [ODbL](https://www.openstreetmap.org/copyright).
 - Relieve y ríos menores: [mapochoverde-web](https://github.com/vaiciant/mapochoverde-web) y [visor-cuenca-maipo](https://github.com/fmirandaa68/visor-cuenca-maipo), a partir de Terrain Tiles (Mapzen, AWS); el resto, UIT-R P.1511.
 - Comunas: Biblioteca del Congreso Nacional, vía [chile-geojson](https://github.com/caracena/chile-geojson). Costa: GSHHG. Países: Natural Earth. Relieve del globo: UIT-R P.1511. Motor 3D: [three.js r128](lib/LICENSE-three.txt) (MIT).
+- Contornos de áreas protegidas: © colaboradores de OpenStreetMap, ODbL.
+- Turismo: [atractivos turísticos de Sernatur](https://www.sernatur.cl/destinos/), versión 2020.
+- Observaciones de especies: proyecto RIO MAPOCHO en [iNaturalist](https://www.inaturalist.org/projects/rio-mapocho-75c1d6d4-1005-4ac8-9744-7f05c49546d4). Solo se usan conteos.
 - Calidad del agua: [Laboratorio Ambiental de la DGA](https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/), [Reporte Mapocho](https://www.gob.cl/reportemapocho/), ACHIPIA, PUCV y UPLA. Parte de la recopilación por punto viene de mapocho_sim.
 - Prensa y organismos: enlazados en el panel, en "Fuentes y límites".
 

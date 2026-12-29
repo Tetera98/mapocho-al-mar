@@ -1,6 +1,6 @@
 # Pauta de revisión externa
 
-**Estado: pendiente.** Mapocho al Mar lo hizo José Miguel Aránguiz Cádiz con datos públicos, a título personal. Ningún especialista externo lo ha revisado todavía.
+**Estado: pendiente.** Mapocho al Mar lo hizo José Miguel Aránguiz Cádiz con datos públicos, como aporte de The Hidden Chile SpA. Ningún especialista externo lo ha revisado todavía.
 
 ## Qué conviene comprobar
 
@@ -13,6 +13,8 @@
 | Mar después del 23 de diciembre | Escenario propio con la deriva media del mes anterior. ¿Es razonable mostrarlo o conviene quitarlo? | `herramientas/mar.py` |
 | Comunas | ¿Es correcta la separación entre vínculo directo, indirecto, por vigilar y medida regional? | `region.json`, campo `c` |
 | Áreas protegidas | ¿Falta alguna? ¿Es correcta su relación con el agua? | `areas.json` |
+| Ecosistemas | ¿Es correcta la franja de impacto, la clasificación por evidencia y lo que podría pasar en semanas, años y décadas? ¿Son comparables los casos de otros países? | `ecos.json` |
+| Otros metales | ¿Está bien resumido el cobre y el cadmio, y su comparación con la norma de riego? | «El río antes y después» |
 | Aves y humedal | Especies, rutas migratorias esquemáticas y recomendaciones al visitar. | «El humedal y sus aves» |
 | Salud | ¿Son prudentes y claras las recomendaciones de cada ficha? | `extras.js`, función `ficha` |
 | Qué falta medir | ¿Hay resultados públicos que no encontré? | `vacios.json` |

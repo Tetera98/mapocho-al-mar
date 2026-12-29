@@ -8,10 +8,10 @@
     "Irrigation is working again"
    ],
    "texto": [
-    "Se ordenó reabrir las 19 bocatomas entre el 24 y el 26 de diciembre. Faltan resultados recientes en la mayoría de los canales.",
-    "All 19 intakes were ordered reopened between 24 and 26 December. Most canals still lack recent results."
+    "Las 19 bocatomas se reabrieron entre el 24 y el 26 de diciembre. En 40 de 48 muestras nuevas, tomadas hasta el 25, el manganeso superaba la norma de riego.",
+    "The 19 intakes reopened between 24 and 26 December. In 40 of 48 new samples, taken up to the 25th, manganese exceeded the irrigation standard."
    ],
-   "fuente": "https://www.gob.cl/reportemapocho/"
+   "fuente": "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B015_-seguimiento-de-los-riesgos-agronomicos-y-de-inocuidad-evento-Los-Bronces.pdf"
   },
   {
    "estado": "P",
@@ -38,14 +38,14 @@
    "fuente": "https://www.minsal.cl/comunicado-de-prensa-como-ministerio-de-salud-hemos-decidido-decretar-alerta-sanitaria-en-la-region-metropolitana/"
   },
   {
-   "estado": "P",
+   "estado": "C",
    "titulo": [
     "Los parques reabren",
     "The parks reopen"
    ],
    "texto": [
-    "El 23 de diciembre cerró el Parque de la Familia y se cerraron las bajadas al río en el Parque Mapocho Río. No encontré su reapertura.",
-    "On 23 December La Familia Park closed and river access was shut at Mapocho Río Park. I found no reopening."
+    "La piscina Tupahue reabrió el 27 de diciembre. Siguen sin reapertura que haya encontrado el Parque de la Familia, el Parque de los Reyes y las bajadas al río en el Parque Mapocho Río.",
+    "The Tupahue pool reopened on 27 December. I found no reopening for La Familia Park, Los Reyes Park or river access at Mapocho Río Park."
    ],
    "fuente": "https://www.pauta.cl/actualidad/2026/12/23/parquemet-adopta-medidas-por-contaminacion-del-rio-mapocho-revisa-los-recintos-afectados.html"
   },

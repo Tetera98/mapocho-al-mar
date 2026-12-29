@@ -183,8 +183,8 @@
   {
    "fecha": "2026-12-27",
    "tarde": false,
-   "es": "Último dato: 0,470 mg/L de manganeso en San Enrique. La captación de agua potable sigue cerrada y la mina, paralizada hasta el 15 de enero.",
-   "en": "Latest reading: 0.470 mg/L of manganese at San Enrique. The drinking water intake remains closed and the mine is halted until 15 January.",
+   "es": "El manganeso marca 0,470 mg/L en San Enrique. La captación de agua potable sigue cerrada y la mina, paralizada hasta el 15 de enero.",
+   "en": "Manganese reads 0.470 mg/L at San Enrique. The drinking water intake remains closed and the mine is halted until 15 January.",
    "fuente": "https://www.gob.cl/reportemapocho/"
   },
   {

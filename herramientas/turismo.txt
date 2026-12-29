@@ -1,0 +1,114 @@
+Acantilados de Mostazal|20|S|R|716314/336467
+Balneario El Tabo|22|S|N|716676/334576
+Balneario Las Cruces|22|S|N|716221/334959
+Balneario Rocas de Santo Domingo|20|S|R|716287/336357
+Caleta El Quisco|23|S|L|716983/333945
+Caleta Pintor Pacheco Altamirano|19|S|R|716161/335810
+Caleta Tunquén|24|S|L|716532/332950
+Casa de Pablo Neruda, Isla Negra|23|Q|I|716840/334428
+Cuncumén|19|Q|L|714235/337352
+Desembocadura del Río Rapel|20|S|R|718325/339035
+Desembocadura Río Maipo|20|S|R|716279/336137
+El Tabo|22|Q|R|716659/334557
+Entorno de Parroquia La Candelaria|24|Q|N|716635/333602
+Estación Costera de Investigaciones Marinas (ECIM)|22|Q|R|716339/335017
+Estación de Ferrocarriles de Cartagena|21|Q|N|716125/335522
+Grúa 82|19|Q|N|716135/335875
+Iglesia de La Candelaria|24|Q|N|716629/333597
+Islote o Peñón de Peñablanca|24|S|R|716947/333648
+Islote Pájaros Niños|24|S|R|716876/333600
+Llo-Lleo|19|Q|N|716103/336126
+Lo Gallardo y San Juan|19|Q|R|715981/336301
+Malvilla|19|Q|R|715276/335873
+Mirador Punta del Lacho|22|S|N|716349/335016
+Museo de Historia Natural e Histórico de San Antonio|19|Q|R|716146/336020
+Playa Chépica|22|S|R|716571/334628
+Playa de Mirasol|24|S|N|716507/333258
+Playa de Tunquén|24|S|N|716571/332837
+Playa El Caleuche|22|S|N|716617/334596
+Playa El Canelillo|24|S|N|716870/333663
+Playa El Canelo|24|S|N|716887/333677
+Playa El Pejerrey|24|S|N|716693/333604
+Playa La Castilla|22|S|R|716753/334518
+Playa Larga de Santo Domingo|20|S|N|716352/336426
+Playa Las Cadenas de Algarrobo|24|S|R|716651/333603
+Playa Los Muermos|22|S|R|716503/334703
+Playa San Carlos|22|S|R|716088/335179
+Playas Blancas|22|S|N|716168/335058
+Puerto San Antonio|19|Q|N|716155/335886
+Punta de Tralca|23|S|N|717015/334254
+Rada El Algarrobo|24|S|R|716504/333301
+Reserva Nacional El Yali|20|S|N|716948/337579
+Sector costero de Isla Negra|23|S|I|716829/334412
+Casino del Pacífico|19|Q|I|716148/335811
+Humedal de Tunquén|24|S|R|716575/332772
+Humedal Río Maipo|20|S|L|716266/336215
+Viña Ventisquero, viñedo Las Terrazas|19|Q|N|714500/336130
+Barrio Bellavista|3|Q|N|706350/334342
+Barrio Patronato|4|Q|R|706476/334314
+Barrio Providencia|3|Q|R|706110/334238
+Barrio Santa Lucía, Mulato Gil de Castro y Parque Forestal|6|Q|N|706409/334376
+Barrio Suecia|3|Q|R|706081/334207
+Borde Río|1|Q|N|705796/333817
+Calle Viña del Mar|3|Q|R|706335/334405
+Casa de Pablo Neruda La Chascona|3|Q|I|706344/334313
+Casa de Santo Domingo 627|6|Q|L|706464/334357
+Casa del Pilar de Esquina|4|Q|L|706474/334312
+Casa Lo Contador|3|Q|L|706180/334198
+Casas del Fundo San Miguel|15|Q|N|709761/336774
+Centro Arte Alameda|6|Q|R|706372/334377
+Centro Cultural Montecarmelo|3|Q|L|706282/334306
+Edificio Sede del Colegio de Enfermeras de Chile|6|Q|L|706459/334363
+El Arrayán|0|S|L|704728/333618
+Embajada de la República Argentina|6|Q|N|706350/334385
+Estación Mapocho|5|Q|N|706536/334323
+Iglesia de El Monte|15|Q|N|709860/336825
+Iglesia de la Veracruz|6|Q|N|706412/334387
+Iglesia de San Pedro|6|Q|N|706475/334353
+Iglesia de Santo Domingo|6|Q|N|706503/334356
+Iglesia Epifanía del Señor|3|Q|L|706293/334318
+Iglesia Santa Filomena|4|Q|N|706435/334298
+Iglesia y Convento Buen Pastor|5|Q|L|706603/334265
+Iglesia y Convento de la Recoleta Franciscana|4|Q|N|706478/334308
+Monasterio del Carmen Bajo de San Rafael|5|Q|L|706533/334293
+Antiguo Edificio del Instituto de Higiene|5|Q|L|706535/334312
+La Piojera|6|Q|R|706522/334335
+Mercado Central de Santiago|6|Q|N|706510/334337
+Multiespacio Ladrón de Bicicletas|3|Q|R|706352/334348
+Municipalidad de Santiago|6|Q|N|706500/334371
+Mural de Pedro Lira|3|Q|L|706061/334203
+Museo Arqueológico de Santiago|6|Q|R|706410/334383
+Museo de Artes Visuales|6|Q|R|706410/334377
+Museo Fray Andresito|4|Q|L|706477/334308
+Museo Nacional de Bellas Artes|6|Q|N|706433/334354
+Palacio Bruna|6|Q|N|706392/334370
+Palacio Schacht|3|Q|L|706121/334248
+Parque Balmaceda|3|S|L|706285/334344
+Parque Bustamante|3|S|L|706322/334402
+Parque de las Esculturas|3|S|R|706182/334220
+Parque Forestal|6|S|R|706458/334342
+Pasajes del Barrio Yungay|6|Q|L|706746/334291
+Plaza Mulato Gil de Castro|6|Q|N|706409/334376
+Posada del Corregidor|6|Q|N|706480/334347
+Sede del Colegio de Arquitectos de Chile|6|Q|N|706368/334376
+Café Concert El Cachafaz|3|Q|R|706336/334344
+Teatro del Puente|3|Q|N|706340/334345
+Teatro Ictus|6|Q|N|706419/334374
+Teatro La Memoria|3|Q|N|706330/334342
+Teatro Lastarria 90|6|Q|N|706416/334390
+Teatro Mori Bellavista|3|Q|N|706346/334346
+Teatro San Ginés|3|Q|N|706325/334341
+Viña Doña Javiera|15|Q|I|709698/336739
+Sky Costanera|3|Q|I|706068/334169
+Parque Bicentenario Vitacura|1|S|R|706022/333974
+Barrio Lastarria|6|Q|I|706411/334382
+Caleta Matanzas|25|S|N|718794/339626
+Estuario Río Rapel|25|S|N|718333/339099
+Islote de Pupuya|25|S|R|718947/339729
+Laguna El Culenar|25|S|L|718210/339136
+Playa La Boca|25|S|R|718490/339265
+Playa Las Brisas|25|S|R|718494/339384
+Playa Las Vegas de Pupuya|25|S|R|718820/339720
+Playa Matanzas|25|S|N|718837/339674
+Bosque de Calabacillo|25|S|N|718605/339436
+Playa Puertecillo|25|S|R|719412/340656

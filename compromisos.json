@@ -10,10 +10,10 @@
     "Measure water at the irrigation intakes"
    ],
    "texto": [
-    "La Sociedad Nacional de Agricultura se lo pidió a la autoridad. Encontré resultados recientes de cuatro canales; hay 19 bocatomas.",
-    "Requested by the national farmers' association. I found recent results for four canals; there are 19 intakes."
+    "La Sociedad Nacional de Agricultura se lo pidió a la autoridad. ACHIPIA informó mediciones nuevas en 12 tomas el 24 y 25 de diciembre, pero no encontré una tabla con el resultado de cada una.",
+    "Requested by the national farmers' association. ACHIPIA reported new measurements at 12 intakes on 24 and 25 December, but I found no table with each result."
    ],
-   "fuente": "https://www.reporteminero.cl/noticia/noticias/2026/12/manganeso-mapocho-94-veces-limite-riego-los-bronces"
+   "fuente": "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B015_-seguimiento-de-los-riesgos-agronomicos-y-de-inocuidad-evento-Los-Bronces.pdf"
   },
   {
    "fecha": "2026-12-09",
@@ -104,12 +104,12 @@
    "estado": "P",
    "vence": "",
    "titulo": [
-    "Publicar las muestras de mar del 23 y 24 de diciembre",
-    "Publish the seawater samples from 23 and 24 December"
+    "Publicar todas las muestras de la desembocadura",
+    "Publish all the river mouth samples"
    ],
    "texto": [
-    "Las tomó la Armada en la desembocadura. No encontré los resultados.",
-    "Taken by the Navy at the river mouth. I found no results."
+    "La Armada informó campañas en la desembocadura del Maipo del 22 al 24 de diciembre. No encontré publicados esos resultados.",
+    "The Navy reported sampling at the Maipo river mouth from 22 to 24 December. I found no published results."
    ],
    "fuente": "https://g5noticias.cl/2026/12/24/monitoreos-realizados-por-la-armada-y-la-seremi-de-salud-no-evidencian-hasta-ahora-alteraciones-en-la-calidad-del-agua-en-la-region-de-valparaiso/"
   },
