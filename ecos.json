@@ -3461,6 +3461,232 @@
 ]
 ]
 ]
+},
+"Aguas subterráneas": {
+"g": [
+[
+[
+-70.5499,
+-33.3956
+],
+[
+-70.5635,
+-33.3972
+],
+[
+-70.5876,
+-33.4032
+],
+[
+-70.599,
+-33.4021
+],
+[
+-70.6069,
+-33.3981
+],
+[
+-70.6123,
+-33.3918
+],
+[
+-70.6145,
+-33.3843
+],
+[
+-70.613,
+-33.3767
+],
+[
+-70.6065,
+-33.3688
+],
+[
+-70.5954,
+-33.3637
+],
+[
+-70.5512,
+-33.355
+],
+[
+-70.5391,
+-33.3563
+],
+[
+-70.5188,
+-33.3462
+],
+[
+-70.4964,
+-33.3427
+],
+[
+-70.4699,
+-33.3426
+],
+[
+-70.4569,
+-33.3458
+],
+[
+-70.4405,
+-33.3541
+],
+[
+-70.4318,
+-33.3653
+],
+[
+-70.4311,
+-33.3729
+],
+[
+-70.434,
+-33.3803
+],
+[
+-70.44,
+-33.3861
+],
+[
+-70.4483,
+-33.3896
+],
+[
+-70.4707,
+-33.3884
+],
+[
+-70.4817,
+-33.3833
+],
+[
+-70.4934,
+-33.3824
+],
+[
+-70.502,
+-33.3836
+],
+[
+-70.5091,
+-33.3885
+],
+[
+-70.5288,
+-33.3963
+],
+[
+-70.5419,
+-33.3971
+],
+[
+-70.5499,
+-33.3956
+]
+]
+],
+"z": [
+[
+[
+-70.551,
+-33.4048
+],
+[
+-70.5924,
+-33.4123
+],
+[
+-70.6054,
+-33.4096
+],
+[
+-70.617,
+-33.4023
+],
+[
+-70.6236,
+-33.3925
+],
+[
+-70.6252,
+-33.3814
+],
+[
+-70.6215,
+-33.3706
+],
+[
+-70.6132,
+-33.3618
+],
+[
+-70.5995,
+-33.3554
+],
+[
+-70.5552,
+-33.3465
+],
+[
+-70.5408,
+-33.3465
+],
+[
+-70.5142,
+-33.3355
+],
+[
+-70.4778,
+-33.3333
+],
+[
+-70.4498,
+-33.3387
+],
+[
+-70.433,
+-33.3476
+],
+[
+-70.4226,
+-33.3598
+],
+[
+-70.4201,
+-33.3708
+],
+[
+-70.4229,
+-33.3818
+],
+[
+-70.4305,
+-33.391
+],
+[
+-70.4417,
+-33.3972
+],
+[
+-70.4633,
+-33.3986
+],
+[
+-70.493,
+-33.3915
+],
+[
+-70.5266,
+-33.405
+],
+[
+-70.551,
+-33.4048
+]
+]
+]
 }
 },
 "eco": [
@@ -3483,8 +3709,8 @@
 "pH 5.38 on 22 December: acidic water, below what aquatic life needs."
 ],
 "vive": [
-"El sapo de pecho espinoso de La Parva, que solo existe en la cordillera de Chile central, y plantas de vega.",
-"The La Parva spiny-chest frog, found only in the Andes of central Chile, and wetland plants."
+"Anfibios de altura, como el sapo de pecho espinoso de La Parva, En Peligro y exclusivo de Chile, y plantas de vega.",
+"High mountain amphibians, such as the La Parva spiny-chest frog, Endangered and found only in Chile, and wetland plants."
 ],
 "plazos": [
 [
@@ -3643,8 +3869,8 @@
 "Dead fish at La Patera, with no official cause. I found no public tests since the spill."
 ],
 "vive": [
-"La carmelita, pez En Peligro que solo vive en Chile, registrada en El Monte en 2024. Y la pancora de Papudo, un cangrejo de río también exclusivo de Chile, presente en Talagante.",
-"The carmelita, an Endangered fish found only in Chile, recorded in El Monte in 2024. And the Papudo pancora, a river crab also found only in Chile, present in Talagante."
+"La carmelita, pez En Peligro que solo vive en Chile, registrada en El Monte en 2024. Y la pancora de Papudo, un cangrejo de río En Peligro Crítico, también exclusivo de Chile, con registro en Talagante.",
+"The carmelita, an Endangered fish found only in Chile, recorded in El Monte in 2024. And the Papudo pancora, a Critically Endangered river crab also found only in Chile, recorded in Talagante."
 ],
 "plazos": [
 [
@@ -3819,6 +4045,58 @@
 ]
 ],
 "fuente": "https://github.com/miguelcarcamov/mapocho_sim"
+},
+{
+"clase": "5",
+"p": [
+-70.525,
+-33.395
+],
+"nombre": [
+"Aguas subterráneas",
+"Groundwater"
+],
+"tipo": [
+"Entrada del Mapocho al valle · franja referencial",
+"Where the Mapocho enters the valley · indicative band"
+],
+"texto": [
+"No encontré mediciones de metales en napas de esta zona desde el derrame.",
+"I found no metal measurements in groundwater of this area since the spill."
+],
+"vive": [
+"Son el agua de pozos y norias, y en la parte baja del valle vuelven a salir hacia el río.",
+"They supply wells, and in the lower valley they flow back into the river."
+],
+"plazos": [
+[
+"Lo que se infiltra puede tardar más que esto en llegar a un pozo.",
+"What seeps in may take longer than this to reach a well."
+],
+[
+"Según hidrogeólogos, un pozo cercano podría verse afectado por años.",
+"According to hydrogeologists, a nearby well could be affected for years."
+],
+[
+"Una napa se recupera mucho más lento que un río.",
+"Groundwater recovers much more slowly than a river."
+]
+],
+"fuentes": [
+[
+"https://www.timeline.cl/mapocho-fallas-de-contencion-manganeso-y-riesgo-en-las-napas-bajo-analisis-de-expertos-de-la-ucn/",
+"C. Herrera, U. Católica del Norte, en Timeline"
+],
+[
+"https://repositorio.uchile.cl/handle/2250/176921",
+"Briceño, 2020, Universidad de Chile"
+],
+[
+"https://mma.gob.cl/wp-content/uploads/2017/12/Maipo.pdf",
+"Dirección General de Aguas, 2004"
+]
+],
+"fuente": "https://www.timeline.cl/mapocho-fallas-de-contencion-manganeso-y-riesgo-en-las-napas-bajo-analisis-de-expertos-de-la-ucn/"
 }
 ],
 "avistamientos": {

@@ -98,6 +98,8 @@ for k,o in me['series'].items():
     for f,v in o.items():
         dia(f,f'metales {k}')
         if isinstance(v,bool) or not isinstance(v,(int,float)) or not 0<v<500: err.append(f'metales {k} {f}: valor inválido')
+for e in json.loads((R/'especies.json').read_text('utf8'))['especies']:
+    if e['cat'] not in ('CR','EN','VU','NT','LC') or e['amb'] not in ('agua','ribera','mar') or not e['fuentes'] or not all(f[0].startswith('https://') for f in e['fuentes']) or any(len(e[k])!=2 or not all(e[k]) for k in ('n','donde','sabe')): err.append(f"especie {e['sci']}: ficha incompleta")
 import hashlib
 for f in ('textos.js','extras.js','mapa.js'):
     if f'src="{f}?v={hashlib.sha256((R/f).read_bytes()).hexdigest()[:8]}"' not in (R/'index.html').read_text('utf8'): err.append(f'{f} cambió: corre herramientas/version.py')

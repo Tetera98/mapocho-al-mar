@@ -14,7 +14,7 @@ Un aporte de The Hidden Chile SpA, creado por [José Miguel Aránguiz Cádiz](ht
 - Qué falta medir: ocho tipos de medición en 32 comunas, con su fuente y una solicitud de transparencia lista para copiar.
 - El mar, separando medición, simulación y escenario.
 - Áreas protegidas y parques, con su contorno y su relación con el agua.
-- Ecosistemas: por dónde pasó el agua, qué se midió y qué podría pasar en semanas, años y décadas.
+- Ecosistemas: especies en juego, cadena alimentaria, aguas subterráneas, por dónde pasó el agua, qué se midió y qué podría pasar en semanas, años y décadas.
 - Turismo: atractivos oficiales cerca del río y la costa, balnearios históricos y cierres.
 
 Un vínculo no significa que el agua de la llave esté contaminada. Los análisis publicados cumplen la norma chilena.
@@ -46,7 +46,8 @@ La fecha de corte está en `datos.json`. Cada actualización se propone en un *p
 - `compromisos.json`: pedidos y anuncios públicos. `P` pendiente, `C` cumplido en parte, `L` cumplido.
 - `areas.json`: áreas protegidas y parques según su relación con el agua. `A` en el recorrido, `B` conectada con la desembocadura, `C` la simulación marina pasa a menos de 4 km, `U` parque urbano con cierres, `D` vecina sin contacto conocido.
 - `zonas.json`: contornos simplificados de las áreas de `areas.json` y una franja a su alrededor.
-- `ecos.json`: siete ecosistemas, con su zona, lo medido, tres plazos y sus fuentes; y observaciones de iNaturalist de 2025 y 2026.
+- `especies.json`: especies destacadas, con categoría de conservación, si viven solo en Chile, dónde se registraron y su fuente.
+- `ecos.json`: siete ecosistemas y las aguas subterráneas, con su zona, lo medido, tres plazos y sus fuentes; y observaciones de iNaturalist de 2025 y 2026.
 - `turismo.json`: atractivos de Sernatur: nombre, comuna, grupo (`S` naturaleza, `Q` cultura), jerarquía, longitud y latitud.
 - `vida.json`: cierres y reaperturas (`T`) y balnearios históricos (`H`).
 - `puntos.json`: manganeso en doce lugares, en veces la norma de riego: valor más alto y último, con fecha y fuente.

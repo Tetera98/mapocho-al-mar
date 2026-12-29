@@ -14,6 +14,8 @@
 | Comunas | ¿Es correcta la separación entre vínculo directo, indirecto, por vigilar y medida regional? | `region.json`, campo `c` |
 | Áreas protegidas | ¿Falta alguna? ¿Es correcta su relación con el agua? | `areas.json` |
 | Ecosistemas | ¿Es correcta la franja de impacto, la clasificación por evidencia y lo que podría pasar en semanas, años y décadas? ¿Son comparables los casos de otros países? | `ecos.json` |
+| Especies y cadena alimentaria | ¿Es correcta la selección, la categoría de cada especie y las relaciones de dieta del esquema? ¿Falta alguna endémica importante? | `especies.json`, `textos.js` (`CAD`) |
+| Aguas subterráneas | ¿Es correcta la franja de infiltración y lo que se dice de plazos y pozos? | `textos.js` (`ECX`) |
 | Otros metales | ¿Está bien resumido el cobre y el cadmio, y su comparación con la norma de riego? | «El río antes y después» |
 | Aves y humedal | Especies, rutas migratorias esquemáticas y recomendaciones al visitar. | «El humedal y sus aves» |
 | Salud | ¿Son prudentes y claras las recomendaciones de cada ficha? | `extras.js`, función `ficha` |
