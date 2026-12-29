@@ -108,10 +108,10 @@
     "Publish all the river mouth samples"
    ],
    "texto": [
-    "La Armada informó campañas en la desembocadura del Maipo del 22 al 24 de diciembre. No encontré publicados esos resultados.",
-    "The Navy reported sampling at the Maipo river mouth from 22 to 24 December. I found no published results."
+    "La Armada volvió a muestrear la desembocadura del Maipo entre el 22 y el 24 de diciembre. Los resultados se esperan a fines de mes. No los encontré publicados.",
+    "The Navy sampled the Maipo river mouth again between 22 and 24 December. Results are expected at the end of the month. I found none published."
    ],
-   "fuente": "https://g5noticias.cl/2026/12/24/monitoreos-realizados-por-la-armada-y-la-seremi-de-salud-no-evidencian-hasta-ahora-alteraciones-en-la-calidad-del-agua-en-la-region-de-valparaiso/"
+   "fuente": "https://www.elmostrador.cl/aqui-valparaiso/2026/12/28/crisis-del-maipo-las-brechas-de-informacion-en-el-monitoreo-del-agua/"
   },
   {
    "fecha": "2026-12-24",
@@ -168,6 +168,20 @@
     "The government launched Reporte Mapocho, with access to the laboratory reports."
    ],
    "fuente": "https://www.gob.cl/reportemapocho/"
+  },
+  {
+   "fecha": "2026-12-28",
+   "estado": "P",
+   "vence": "",
+   "titulo": [
+    "Publicar los metales del Maipo en Cabimbao y la desembocadura",
+    "Publish metals in the Maipo at Cabimbao and the river mouth"
+   ],
+   "texto": [
+    "La Dirección General de Aguas tiene muestras en laboratorio. Fuentes de Gobierno dijeron que los resultados estarían esta semana.",
+    "The national water authority has samples at the laboratory. Government sources said results would be ready this week."
+   ],
+   "fuente": "https://www.elmostrador.cl/aqui-valparaiso/2026/12/28/crisis-del-maipo-las-brechas-de-informacion-en-el-monitoreo-del-agua/"
   }
  ]
 }
