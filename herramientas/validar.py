@@ -84,6 +84,14 @@ for n,c,k,j,x,y in tu['atractivos']:
 ec=json.loads((R/'ecos.json').read_text('utf8'))
 for e in ec['eco']:
     if e['nombre'][0] not in ec['zonas'] or len(e['plazos'])!=3 or not all(f[0].startswith('https://') for f in e['fuentes']): err.append(f"ecosistema {e['nombre'][0]}: ficha incompleta")
+pu=json.loads((R/'puntos.json').read_text('utf8'));dia(pu['corte'],'puntos')
+for p in pu['puntos']:
+    for k in ('alto','ultimo'):
+        v=p[k]
+        if v is None: continue
+        dia(v[1],p['nombre'][0])
+        if not 0<v[0]<5000 or v[2] not in pu['fuentes']: err.append(f"punto {p['nombre'][0]}: valor o fuente inválida")
+    if p['ultimo'] and p['ultimo'][1]<p['alto'][1]: err.append(f"punto {p['nombre'][0]}: el último es anterior al más alto")
 import hashlib
 for f in ('textos.js','extras.js','mapa.js'):
     if f'src="{f}?v={hashlib.sha256((R/f).read_bytes()).hexdigest()[:8]}"' not in (R/'index.html').read_text('utf8'): err.append(f'{f} cambió: corre herramientas/version.py')
