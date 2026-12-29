@@ -1,5 +1,5 @@
 {
- "corte": "2026-12-28",
+ "corte": "2026-12-29",
  "fuentes": {
   "SMA": [
    "SMA, con muestras de la empresa",
@@ -35,6 +35,11 @@
    "BioBioChile",
    "BioBioChile",
    "https://www.biobiochile.cl/"
+  ],
+  "LT": [
+   "La Tercera, dato del Gobierno",
+   "La Tercera, government figure",
+   "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
   ]
  },
  "puntos": [
@@ -133,9 +138,9 @@
     "SMA"
    ],
    "ultimo": [
-    2,
-    "2026-12-28",
-    "RM"
+    2.9,
+    "2026-12-29",
+    "LT"
    ]
   },
   {

@@ -1,6 +1,32 @@
 {
  "cambios": [
   {
+   "id": "2026-12-29-a",
+   "fecha": "2026-12-29",
+   "comunas": "*",
+   "titulo": [
+    "El manganeso vuelve a subir: 0,582 mg/L",
+    "Manganese rises again: 0.582 mg/L"
+   ],
+   "texto": [
+    "Es la medición en San Enrique. Había bajado a 0,391 el día 28. Sigue bajo 0,6, la línea para volver a captar agua potable, y casi triplica la norma de riego.",
+    "Measured at San Enrique. It had fallen to 0.391 on the 28th. It remains below 0.6, the level for resuming drinking water intake, and is almost three times the irrigation standard."
+   ]
+  },
+  {
+   "id": "2026-12-29-b",
+   "fecha": "2026-12-29",
+   "comunas": "*",
+   "titulo": [
+    "La autoridad cuenta al menos 17 derrames",
+    "The regulator counts at least 17 spills"
+   ],
+   "texto": [
+    "También ordenó a la empresa vigilar agua, sedimentos, suelos y pozos hasta la desembocadura del Maipo, con un primer informe el 4 de enero.",
+    "It also ordered the company to monitor water, sediment, soil and wells down to the mouth of the Maipo, with a first report on 4 January."
+   ]
+  },
+  {
    "id": "2026-12-27-a",
    "fecha": "2026-12-27",
    "comunas": "*",

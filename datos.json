@@ -1,5 +1,5 @@
 {
- "corte": "2026-12-28",
+ "corte": "2026-12-29",
  "unidad": "mg/L de manganeso",
  "los_almendros": {
   "2026-11-24": 0.51,
@@ -67,7 +67,8 @@
   "2026-12-25": 0.693,
   "2026-12-26": 0.601,
   "2026-12-27": 0.47,
-  "2026-12-28": 0.391
+  "2026-12-28": 0.391,
+  "2026-12-29": 0.582
  },
  "fuente_san_enrique": "https://www.gob.cl/reportemapocho/",
  "dga_los_almendros": {
@@ -193,6 +194,20 @@
    "es": "El manganeso baja a 0,391 mg/L en San Enrique a las 7:00, casi el doble de la norma de riego. El Gobierno recomienda evitar el contacto con el río y los canales.",
    "en": "Manganese falls to 0.391 mg/L at San Enrique at 7:00, almost twice the irrigation standard. The government advises avoiding contact with the river and canals.",
    "fuente": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/gobierno-dice-que-riesgo-de-racionamiento-de-agua-por-los-bronces-ha-bajado-a-su-minima-expresion.shtml"
+  },
+  {
+   "fecha": "2026-12-29",
+   "tarde": false,
+   "es": "El manganeso sube a 0,582 mg/L en San Enrique. El Gobierno lo atribuye a deshielos que desbordaron una obra y arrastraron restos del derrame del 19.",
+   "en": "Manganese rises to 0.582 mg/L at San Enrique. The government blames snowmelt that overflowed a structure and carried remains of the spill of the 19th.",
+   "fuente": "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
+  },
+  {
+   "fecha": "2026-12-29",
+   "tarde": true,
+   "es": "Se conoce el recuento de la Superintendencia del Medio Ambiente: al menos 17 derrames o aportes desde el 25 de noviembre. Ordena vigilar hasta la desembocadura del Maipo.",
+   "en": "The environmental regulator's count becomes known: at least 17 spills or inflows since 25 November. It orders monitoring down to the mouth of the Maipo.",
+   "fuente": "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/"
   }
  ]
 }

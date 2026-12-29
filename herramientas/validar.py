@@ -84,6 +84,17 @@ for n,c,k,j,x,y in tu['atractivos']:
 ec=json.loads((R/'ecos.json').read_text('utf8'))
 for e in ec['eco']:
     if e['nombre'][0] not in ec['zonas'] or len(e['plazos'])!=3 or not all(f[0].startswith('https://') for f in e['fuentes']): err.append(f"ecosistema {e['nombre'][0]}: ficha incompleta")
+cn=json.loads((R/'canales.json').read_text('utf8'));dia(cn['corte'],'canales')
+for c in cn['canales']:
+    if set(c['comunas'])-N: err.append(f"canal {c['canal']}: comuna desconocida")
+    for k in ('alto','ultimo'):
+        v=c[k]
+        if v:
+            dia(v[2],f"canal {c['canal']}")
+            if v[3] not in cn['fuentes'] or not 0<v[0]<200 or not (v[1] is None or 0<v[1]<200): err.append(f"canal {c['canal']} {k}: valor o fuente inválida")
+    if c['ultimo'] and (c['ultimo'][0]>c['alto'][0] or c['ultimo'][2]<c['alto'][2]): err.append(f"canal {c['canal']}: último mayor o anterior al más alto")
+for f in cn['fuentes'].values():
+    if not f[2].startswith('https://'): err.append('canales: fuente sin https')
 pu=json.loads((R/'puntos.json').read_text('utf8'));dia(pu['corte'],'puntos')
 for p in pu['puntos']:
     for k in ('alto','ultimo'):

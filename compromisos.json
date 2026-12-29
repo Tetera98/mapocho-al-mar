@@ -1,5 +1,5 @@
 {
- "corte": "2026-12-28",
+ "corte": "2026-12-29",
  "compromisos": [
   {
    "fecha": "2026-12-15",
@@ -182,6 +182,34 @@
     "The national water authority has samples at the laboratory. Government sources said results would be ready this week."
    ],
    "fuente": "https://www.elmostrador.cl/aqui-valparaiso/2026/12/28/crisis-del-maipo-las-brechas-de-informacion-en-el-monitoreo-del-agua/"
+  },
+  {
+   "fecha": "2026-12-28",
+   "estado": "P",
+   "vence": "2027-01-04",
+   "titulo": [
+    "Vigilar desde el río San Francisco al mar",
+    "Monitor from the San Francisco river to the sea"
+   ],
+   "texto": [
+    "La Superintendencia ordenó a la empresa medir agua, sedimentos, bocatomas, suelos agrícolas y pozos hasta la desembocadura del Maipo. El primer informe vence el 4 de enero; luego, uno por semana.",
+    "The regulator ordered the company to test water, sediment, intakes, farm soil and wells down to the mouth of the Maipo. The first report is due 4 January, then one every week."
+   ],
+   "fuente": "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/"
+  },
+  {
+   "fecha": "2026-12-28",
+   "estado": "P",
+   "vence": "",
+   "titulo": [
+    "Vaciar y sellar las piscinas de contención",
+    "Empty and seal the containment ponds"
+   ],
+   "texto": [
+    "La empresa tiene cinco días desde la notificación para retirar las soluciones acumuladas. Después debe impermeabilizar las estructuras e informar cuánto se filtró.",
+    "The company has five days from notification to remove the stored solutions. It must then waterproof the structures and report how much leaked."
+   ],
+   "fuente": "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/"
   }
  ]
 }

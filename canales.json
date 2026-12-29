@@ -1,0 +1,361 @@
+{
+ "corte": "2026-12-29",
+ "limites": {
+  "mn": 0.2,
+  "cu": 0.2
+ },
+ "fuentes": {
+  "D7": [
+   "DGA, informe 407",
+   "DGA, report 407",
+   "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20407-26.pdf"
+  ],
+  "D8": [
+   "DGA, informe 408",
+   "DGA, report 408",
+   "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20408-26.pdf"
+  ],
+  "M12": [
+   "ACHIPIA, minuta 12, según Mapocho Emergencia",
+   "ACHIPIA, report 12, via Mapocho Emergencia",
+   "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-de-Evaluacion-de-Riesgo-N%C2%B012-1.pdf"
+  ],
+  "M13": [
+   "ACHIPIA, minuta 13",
+   "ACHIPIA, report 13",
+   "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B013_-seguimiento-del-riesgo-en-inocuidad-evento-Los-Bronces.pdf"
+  ],
+  "M14": [
+   "ACHIPIA, minuta 14",
+   "ACHIPIA, report 14",
+   "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B014_-seguimiento-de-los-riesgos-agronomicos-y-de-inocuidad-evento-Los-Bronces.pdf"
+  ],
+  "M15": [
+   "ACHIPIA, minuta 15",
+   "ACHIPIA, report 15",
+   "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B015_-seguimiento-de-los-riesgos-agronomicos-y-de-inocuidad-evento-Los-Bronces.pdf"
+  ],
+  "BB": [
+   "BioBioChile",
+   "BioBioChile",
+   "https://www.biobiochile.cl/"
+  ]
+ },
+ "canales": [
+  {
+   "canal": "Las Mercedes",
+   "comunas": [
+    "Maipú",
+    "Padre Hurtado",
+    "Curacaví",
+    "María Pinto"
+   ],
+   "alto": [
+    11.4,
+    null,
+    "2026-12-04",
+    "M15"
+   ],
+   "ultimo": [
+    0.22,
+    null,
+    "2026-12-26",
+    "BB"
+   ],
+   "nota": null
+  },
+  {
+   "canal": "Esperanza Bajo",
+   "comunas": [
+    "Padre Hurtado"
+   ],
+   "alto": [
+    4.327,
+    0.218,
+    "2026-12-22",
+    "M13"
+   ],
+   "ultimo": [
+    3.263,
+    0.1685,
+    "2026-12-22",
+    "M14"
+   ],
+   "nota": [
+    "seco desde el 23",
+    "dry since the 23rd"
+   ]
+  },
+  {
+   "canal": "Bombilla",
+   "comunas": [],
+   "alto": [
+    3.87,
+    2.11,
+    "2026-12-07",
+    "D7"
+   ],
+   "ultimo": null,
+   "nota": null
+  },
+  {
+   "canal": "Lo Aguirre",
+   "comunas": [
+    "Talagante"
+   ],
+   "alto": [
+    2.452,
+    3.19,
+    "2026-12-21",
+    "M12"
+   ],
+   "ultimo": [
+    0.422,
+    0.308,
+    "2026-12-23",
+    "M14"
+   ],
+   "nota": null
+  },
+  {
+   "canal": "Esperanza Alto",
+   "comunas": [
+    "Maipú",
+    "Padre Hurtado"
+   ],
+   "alto": [
+    2.37,
+    1.46,
+    "2026-12-07",
+    "D7"
+   ],
+   "ultimo": null,
+   "nota": null
+  },
+  {
+   "canal": "Castillo y Santa Cruz",
+   "comunas": [
+    "Padre Hurtado",
+    "Peñaflor",
+    "Talagante"
+   ],
+   "alto": [
+    2.03,
+    0.875,
+    "2026-12-07",
+    "D7"
+   ],
+   "ultimo": null,
+   "nota": null
+  },
+  {
+   "canal": "Romero",
+   "comunas": [
+    "Peñaflor"
+   ],
+   "alto": [
+    1.19,
+    0.622,
+    "2026-12-09",
+    "D8"
+   ],
+   "ultimo": [
+    0.039,
+    0.01,
+    "2026-12-25",
+    "M15"
+   ],
+   "nota": null
+  },
+  {
+   "canal": "Mallarauco",
+   "comunas": [
+    "Peñaflor",
+    "Melipilla"
+   ],
+   "alto": [
+    1.18,
+    null,
+    "2026-12-25",
+    "M15"
+   ],
+   "ultimo": [
+    0.3,
+    0.27,
+    "2026-12-25",
+    "M15"
+   ],
+   "nota": null
+  },
+  {
+   "canal": "El Paico",
+   "comunas": [
+    "El Monte"
+   ],
+   "alto": [
+    1.13,
+    0.598,
+    "2026-12-09",
+    "D8"
+   ],
+   "ultimo": null,
+   "nota": null
+  },
+  {
+   "canal": "San Miguel",
+   "comunas": [
+    "El Monte"
+   ],
+   "alto": [
+    1.05,
+    0.532,
+    "2026-12-09",
+    "D8"
+   ],
+   "ultimo": null,
+   "nota": null
+  },
+  {
+   "canal": "San José",
+   "comunas": [
+    "El Monte"
+   ],
+   "alto": [
+    0.688,
+    0.363,
+    "2026-12-09",
+    "D8"
+   ],
+   "ultimo": null,
+   "nota": null
+  },
+  {
+   "canal": "Chiñihue",
+   "comunas": [
+    "El Monte"
+   ],
+   "alto": [
+    0.409,
+    0.166,
+    "2026-12-09",
+    "D8"
+   ],
+   "ultimo": null,
+   "nota": null
+  },
+  {
+   "canal": "Las Manresas",
+   "comunas": [],
+   "alto": [
+    0.156,
+    0.031,
+    "2026-12-09",
+    "D8"
+   ],
+   "ultimo": null,
+   "nota": null
+  }
+ ],
+ "verduras": {
+  "fecha": "2026-12-10 / 2026-12-11",
+  "fuente": "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B013_-seguimiento-del-riesgo-en-inocuidad-evento-Los-Bronces.pdf",
+  "muestras": [
+   {
+    "nombre": [
+     "Cilantro",
+     "Cilantro"
+    ],
+    "cadmio": 0.00066,
+    "limite_ue": 0.2
+   },
+   {
+    "nombre": [
+     "Repollo",
+     "Cabbage"
+    ],
+    "cadmio": 0.00082,
+    "limite_ue": 0.04
+   },
+   {
+    "nombre": [
+     "Lechuga",
+     "Lettuce"
+    ],
+    "cadmio": 0.00331,
+    "limite_ue": 0.1
+   },
+   {
+    "nombre": [
+     "Acelga",
+     "Chard"
+    ],
+    "cadmio": 0.01381,
+    "limite_ue": 0.2
+   },
+   {
+    "nombre": [
+     "Lechuga",
+     "Lettuce"
+    ],
+    "cadmio": 0.00901,
+    "limite_ue": 0.1
+   },
+   {
+    "nombre": [
+     "Brócoli, hojas",
+     "Broccoli leaves"
+    ],
+    "cadmio": 0.00576,
+    "limite_ue": 0.04
+   },
+   {
+    "nombre": [
+     "Brócoli, hojas",
+     "Broccoli leaves"
+    ],
+    "cadmio": 0.00664,
+    "limite_ue": 0.04
+   },
+   {
+    "nombre": [
+     "Lechuga",
+     "Lettuce"
+    ],
+    "cadmio": 0.02503,
+    "limite_ue": 0.1
+   },
+   {
+    "nombre": [
+     "Brócoli, hojas",
+     "Broccoli leaves"
+    ],
+    "cadmio": 0.01187,
+    "limite_ue": 0.04
+   },
+   {
+    "nombre": [
+     "Brócoli, hojas",
+     "Broccoli leaves"
+    ],
+    "cadmio": 0.02833,
+    "limite_ue": 0.04
+   },
+   {
+    "nombre": [
+     "Betarraga",
+     "Beetroot"
+    ],
+    "cadmio": 0.05674,
+    "limite_ue": 0.06
+   },
+   {
+    "nombre": [
+     "Betarraga, dato en duda",
+     "Beetroot, doubtful result"
+    ],
+    "cadmio": 0.2168,
+    "limite_ue": 0.06
+   }
+  ]
+ }
+}
