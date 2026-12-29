@@ -1,0 +1,330 @@
+{
+ "name": "mapocho-al-mar",
+ "title": "Mapocho al Mar: datos",
+ "version": "1.0.0",
+ "created": "2026-12-28",
+ "licenses": [
+  {
+   "name": "GPL-3.0-or-later"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "José Miguel Aránguiz Cádiz",
+   "role": "author",
+   "organization": "The Hidden Chile SpA"
+  }
+ ],
+ "resources": [
+  {
+   "name": "mediciones",
+   "path": "mediciones.csv",
+   "description": "Metales totales en el río Mapocho por día.",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "fecha",
+      "description": "Día del muestreo, AAAA-MM-DD"
+     },
+     {
+      "name": "lugar",
+      "description": "San Enrique (captación de agua potable) o Los Almendros (aguas arriba)"
+     },
+     {
+      "name": "metal",
+      "description": "manganeso, cobre o cadmio"
+     },
+     {
+      "name": "mg_L",
+      "description": "Concentración total, miligramos por litro"
+     },
+     {
+      "name": "norma_riego_mg_L",
+      "description": "Máximo para riego, NCh 1333"
+     },
+     {
+      "name": "tipo",
+      "description": "maximo_del_dia o muestra_puntual. No son comparables sin considerarlo"
+     },
+     {
+      "name": "quien_mide",
+      "description": "Quién hizo o informó la medición"
+     },
+     {
+      "name": "fuente",
+      "description": "Enlace"
+     }
+    ]
+   }
+  },
+  {
+   "name": "puntos",
+   "path": "puntos.csv",
+   "description": "Manganeso en doce lugares, de la mina a la desembocadura, en veces la norma de riego.",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "lugar",
+      "description": "Nombre"
+     },
+     {
+      "name": "dato",
+      "description": "alto (mayor encontrado) o ultimo"
+     },
+     {
+      "name": "veces_norma",
+      "description": "Concentración dividida por 0,2 mg/L"
+     },
+     {
+      "name": "fecha",
+      "description": "Día"
+     },
+     {
+      "name": "fuente",
+      "description": "Quién lo informa"
+     },
+     {
+      "name": "enlace",
+      "description": "Enlace"
+     },
+     {
+      "name": "longitud",
+      "description": "WGS84"
+     },
+     {
+      "name": "latitud",
+      "description": "WGS84"
+     }
+    ]
+   }
+  },
+  {
+   "name": "comunas",
+   "path": "comunas.csv",
+   "description": "Las 61 comunas y su vínculo con el agua del derrame. Clasificación propia.",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "comuna",
+      "description": "Nombre"
+     },
+     {
+      "name": "vinculo",
+      "description": "Categoría propia"
+     },
+     {
+      "name": "km_mapocho",
+      "description": "Kilómetros en que el río la cruza o bordea"
+     },
+     {
+      "name": "km_canales_mapocho",
+      "description": "Kilómetros de canales que nacen del Mapocho"
+     },
+     {
+      "name": "longitud",
+      "description": "Centro aproximado, WGS84"
+     },
+     {
+      "name": "latitud",
+      "description": "Centro aproximado, WGS84"
+     }
+    ]
+   }
+  },
+  {
+   "name": "que_falta_medir",
+   "path": "que_falta_medir.csv",
+   "description": "Resultados públicos encontrados por comuna, al 2026-12-28. «no_encontrado» no prueba que la medición no exista.",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "comuna",
+      "description": "Nombre"
+     },
+     {
+      "name": "medicion",
+      "description": "rio, llave, riego, suelo, pozos, sed (fondo del río), mar o fauna, según el mapa"
+     },
+     {
+      "name": "estado",
+      "description": "publicado, publicado_antes_del_19_dic, sin_resultado_por_comuna o no_encontrado"
+     },
+     {
+      "name": "detalle",
+      "description": "Explicación"
+     },
+     {
+      "name": "fuente",
+      "description": "Enlace"
+     }
+    ]
+   }
+  },
+  {
+   "name": "hechos",
+   "path": "hechos.csv",
+   "description": "Línea de tiempo.",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "fecha",
+      "description": "Día"
+     },
+     {
+      "name": "hecho",
+      "description": "Texto"
+     },
+     {
+      "name": "fuente",
+      "description": "Enlace"
+     }
+    ]
+   }
+  },
+  {
+   "name": "compromisos",
+   "path": "compromisos.csv",
+   "description": "Pedidos y anuncios públicos, con su estado.",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "fecha",
+      "description": "Día del pedido o anuncio"
+     },
+     {
+      "name": "titulo",
+      "description": "Qué"
+     },
+     {
+      "name": "estado",
+      "description": "pendiente, parcial o cumplido"
+     },
+     {
+      "name": "vence",
+      "description": "Plazo, si se conoce"
+     },
+     {
+      "name": "detalle",
+      "description": "Explicación"
+     },
+     {
+      "name": "fuente",
+      "description": "Enlace"
+     }
+    ]
+   }
+  },
+  {
+   "name": "areas_protegidas",
+   "path": "areas_protegidas.csv",
+   "description": "Áreas protegidas y parques, según su relación con el agua. Selección propia.",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "area",
+      "description": "Nombre"
+     },
+     {
+      "name": "clase",
+      "description": "A en el recorrido, B conectada con la desembocadura, C cerca de la simulación marina, U parque urbano, D vecina sin contacto conocido"
+     },
+     {
+      "name": "detalle",
+      "description": "Explicación"
+     },
+     {
+      "name": "longitud",
+      "description": "WGS84"
+     },
+     {
+      "name": "latitud",
+      "description": "WGS84"
+     },
+     {
+      "name": "fuente",
+      "description": "Enlace"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ecosistemas",
+   "path": "ecosistemas.csv",
+   "description": "Siete ecosistemas. Los plazos son posibilidades según otros casos, no un pronóstico.",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "ecosistema",
+      "description": "Nombre"
+     },
+     {
+      "name": "evidencia",
+      "description": "1 fuera de norma, 2 pocas mediciones, 3 primeros análisis bajos, 4 solo simulación"
+     },
+     {
+      "name": "medido",
+      "description": "Qué se midió"
+     },
+     {
+      "name": "semanas",
+      "description": "Qué podría pasar"
+     },
+     {
+      "name": "anos",
+      "description": "Qué podría pasar"
+     },
+     {
+      "name": "decadas",
+      "description": "Qué podría pasar"
+     },
+     {
+      "name": "fuentes",
+      "description": "Enlaces separados por espacio"
+     }
+    ]
+   }
+  },
+  {
+   "name": "turismo",
+   "path": "turismo.csv",
+   "description": "Atractivos de Sernatur cerca del río y la costa, versión 2020. No indica si hoy están abiertos.",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "atractivo",
+      "description": "Nombre"
+     },
+     {
+      "name": "comuna",
+      "description": "Nombre"
+     },
+     {
+      "name": "grupo",
+      "description": "naturaleza o cultura"
+     },
+     {
+      "name": "jerarquia",
+      "description": "I internacional, N nacional, R regional, L local"
+     },
+     {
+      "name": "longitud",
+      "description": "WGS84"
+     },
+     {
+      "name": "latitud",
+      "description": "WGS84"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -8,5 +8,6 @@ authors:
     affiliation: "The Hidden Chile SpA"
 url: "https://tetera98.github.io/mapocho-al-mar/"
 repository-code: "https://github.com/Tetera98/mapocho-al-mar"
+version: 1.0.0
 license: GPL-3.0-or-later
 date-released: "2026-12-28"

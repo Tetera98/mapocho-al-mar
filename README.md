@@ -50,6 +50,9 @@ La fecha de corte está en `datos.json`. Cada actualización se propone en un *p
 - `turismo.json`: atractivos de Sernatur: nombre, comuna, grupo (`S` naturaleza, `Q` cultura), jerarquía, longitud y latitud.
 - `vida.json`: cierres y reaperturas (`T`) y balnearios históricos (`H`).
 - `puntos.json`: manganeso en doce lugares, en veces la norma de riego: valor más alto y último, con fecha y fuente.
+- `metales.json`: cobre y cadmio total en Los Almendros, primera muestra de cada día, con su norma de riego y el contraste de la DGA.
+- `qr/`: un código QR para el mapa y otro por comuna.
+- `paquete/`: datos congelados para citar, en CSV, con diccionario. Se crea con `python3 herramientas/empaqueta.py VERSION`.
 - `reportes.json`: reportes ciudadanos ya revisados: `{"p": [longitud, latitud], "texto": ["español", "inglés"]}`.
 - `region.json`: comunas, ríos, canales, bocatomas, costa y mar.
 - `relieve.json`: alturas divididas por 5. `terreno.jpg`, `entorno.jpg` y `entorno.json`: imagen del relieve y contexto hasta el horizonte. `mundo.json`: países y Chile.
@@ -81,7 +84,12 @@ Si cambias `mapa.js`, `textos.js` o `extras.js`, corre `python3 herramientas/ver
 ## Enlaces directos
 
 - Mapa en 2D, sin necesidad de aceleración gráfica: `#plano`. Aparece solo cuando el equipo no puede abrir el 3D.
+- Versión para insertar en otra página: `?mini`, sola o con comuna: `?mini#comuna=el-monte`.
 - Una comuna: `#comuna=el-monte`. La historia guiada: `#historia`.
+
+## Resumen semanal
+
+`python3 herramientas/resumen.py CARPETA` crea una imagen y borradores de texto para redes con los datos vigentes. No publica nada. Usa la tipografía Overpass, incluida en `herramientas/fuentes/` con licencia OFL.
 
 ## Reportes ciudadanos
 
@@ -109,7 +117,7 @@ Pendiente. La pauta para especialistas está en [REVISION.md](REVISION.md).
 
 ## Cómo citar
 
-Aránguiz Cádiz, J. M. (2026). *Mapocho al Mar: observatorio ciudadano del derrame* [mapa interactivo]. https://tetera98.github.io/mapocho-al-mar/
+Aránguiz Cádiz, J. M. (2026). *Mapocho al Mar: observatorio ciudadano del derrame* (versión 1.0.0) [mapa interactivo y datos]. https://tetera98.github.io/mapocho-al-mar/
 
 ## Seguridad
 

@@ -92,6 +92,12 @@ for p in pu['puntos']:
         dia(v[1],p['nombre'][0])
         if not 0<v[0]<5000 or v[2] not in pu['fuentes']: err.append(f"punto {p['nombre'][0]}: valor o fuente inválida")
     if p['ultimo'] and p['ultimo'][1]<p['alto'][1]: err.append(f"punto {p['nombre'][0]}: el último es anterior al más alto")
+me=json.loads((R/'metales.json').read_text('utf8'));dia(me['corte'],'metales')
+for k,o in me['series'].items():
+    if k not in me['limites']: err.append(f'metales {k}: falta la norma')
+    for f,v in o.items():
+        dia(f,f'metales {k}')
+        if isinstance(v,bool) or not isinstance(v,(int,float)) or not 0<v<500: err.append(f'metales {k} {f}: valor inválido')
 import hashlib
 for f in ('textos.js','extras.js','mapa.js'):
     if f'src="{f}?v={hashlib.sha256((R/f).read_bytes()).hexdigest()[:8]}"' not in (R/'index.html').read_text('utf8'): err.append(f'{f} cambió: corre herramientas/version.py')

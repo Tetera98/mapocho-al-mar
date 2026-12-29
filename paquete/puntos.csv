@@ -1,0 +1,22 @@
+lugar,dato,veces_norma,fecha,fuente,enlace,longitud,latitud
+Junto a la mina,alto,1715,2026-12-20,"SMA, con muestras de la empresa",https://snifa.sma.gob.cl/MedidaProvisional/Ficha/536,-70.33665,-33.18258
+Junto a la mina,ultimo,9.9,2026-12-27,BioBioChile,https://www.biobiochile.cl/,-70.33665,-33.18258
+Paso Marchant,alto,1260,2026-12-19,"SMA, con muestras de la empresa",https://snifa.sma.gob.cl/MedidaProvisional/Ficha/536,-70.34492,-33.2492
+Paso Marchant,ultimo,13,2026-12-27,BioBioChile,https://www.biobiochile.cl/,-70.34492,-33.2492
+Antes del estero Yerba Loca,alto,1070,2026-12-19,"SMA, con muestras de la empresa",https://snifa.sma.gob.cl/MedidaProvisional/Ficha/536,-70.36411,-33.3409
+Antes del estero Yerba Loca,ultimo,12,2026-12-27,BioBioChile,https://www.biobiochile.cl/,-70.36411,-33.3409
+Los Almendros,alto,476,2026-12-20,"SMA, con muestras de la empresa",https://snifa.sma.gob.cl/MedidaProvisional/Ficha/536,-70.39812,-33.37389
+Los Almendros,ultimo,7.3,2026-12-27,BioBioChile,https://www.biobiochile.cl/,-70.39812,-33.37389
+"San Enrique, captación de agua potable",alto,249,2026-12-19,"SMA, con muestras de la empresa",https://snifa.sma.gob.cl/MedidaProvisional/Ficha/536,-70.4735,-33.36263
+"San Enrique, captación de agua potable",ultimo,2,2026-12-28,"Aguas Andinas, Reporte Mapocho",https://www.gob.cl/reportemapocho/,-70.4735,-33.36263
+"Las Hualtatas, Vitacura",alto,112,2026-12-19,BioBioChile,https://www.biobiochile.cl/,-70.5481,-33.3746
+"Parque de la Familia, Quinta Normal",alto,72,2026-12-04,Gobierno de Santiago,https://www.gobiernosantiago.cl/2026/12/15/informe-del-gobierno-de-santiago-revela-que-el-manganeso-en-el-rio-mapocho-alcanzo-casi-94-veces-el-limite-para-riego/,-70.6906,-33.4185
+"Las Mercedes, toma del canal",alto,57,2026-12-04,"ACHIPIA, minuta 15",https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B015_-seguimiento-de-los-riesgos-agronomicos-y-de-inocuidad-evento-Los-Bronces.pdf,-70.822628,-33.502863
+"Las Mercedes, toma del canal",ultimo,1.1,2026-12-26,BioBioChile,https://www.biobiochile.cl/,-70.822628,-33.502863
+El Monte,alto,19,2026-12-21,BioBioChile,https://www.biobiochile.cl/,-70.9833,-33.6846
+Maipo en Cabimbao,alto,4.3,2026-12-22,BioBioChile,https://www.biobiochile.cl/,-71.536,-33.7475
+Maipo en Cabimbao,ultimo,4.3,2026-12-22,BioBioChile,https://www.biobiochile.cl/,-71.536,-33.7475
+"Maipo, de Cuncumén a Santo Domingo",alto,5.4,2026-12-20,PUCV y UPLA,https://www.biobiochile.cl/static/documentos/2026/12/rio-maipo.pdf,-71.6002,-33.6316
+"Maipo, de Cuncumén a Santo Domingo",ultimo,5.4,2026-12-20,PUCV y UPLA,https://www.biobiochile.cl/static/documentos/2026/12/rio-maipo.pdf,-71.6002,-33.6316
+"Desembocadura, donde se mezclan río y mar",alto,0.245,2026-12-20,"Armada, en prensa",https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/24/muestras-de-la-armada-descartan-de-momento-alteracion-en-calidad-de-agua-de-la-region-de-valparaiso.shtml,-71.6292,-33.6188
+"Desembocadura, donde se mezclan río y mar",ultimo,0.245,2026-12-20,"Armada, en prensa",https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/24/muestras-de-la-armada-descartan-de-momento-alteracion-en-calidad-de-agua-de-la-region-de-valparaiso.shtml,-71.6292,-33.6188
