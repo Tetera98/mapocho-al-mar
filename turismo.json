@@ -1,0 +1,918 @@
+{
+"fuente": "https://www.sernatur.cl/destinos/",
+"version": "2020",
+"atractivos": [
+[
+"Acantilados de Mostazal",
+"Santo Domingo",
+"S",
+"R",
+-71.6314,
+-33.6467
+],
+[
+"Balneario El Tabo",
+"El Tabo",
+"S",
+"N",
+-71.6676,
+-33.4576
+],
+[
+"Balneario Las Cruces",
+"El Tabo",
+"S",
+"N",
+-71.6221,
+-33.4959
+],
+[
+"Balneario Rocas de Santo Domingo",
+"Santo Domingo",
+"S",
+"R",
+-71.6287,
+-33.6357
+],
+[
+"Caleta El Quisco",
+"El Quisco",
+"S",
+"L",
+-71.6983,
+-33.3945
+],
+[
+"Caleta Pintor Pacheco Altamirano",
+"San Antonio",
+"S",
+"R",
+-71.6161,
+-33.581
+],
+[
+"Caleta Tunquén",
+"Algarrobo",
+"S",
+"L",
+-71.6532,
+-33.295
+],
+[
+"Casa de Pablo Neruda, Isla Negra",
+"El Quisco",
+"Q",
+"I",
+-71.684,
+-33.4428
+],
+[
+"Cuncumén",
+"San Antonio",
+"Q",
+"L",
+-71.4235,
+-33.7352
+],
+[
+"Desembocadura del Río Rapel",
+"Santo Domingo",
+"S",
+"R",
+-71.8325,
+-33.9035
+],
+[
+"Desembocadura Río Maipo",
+"Santo Domingo",
+"S",
+"R",
+-71.6279,
+-33.6137
+],
+[
+"El Tabo",
+"El Tabo",
+"Q",
+"R",
+-71.6659,
+-33.4557
+],
+[
+"Entorno de Parroquia La Candelaria",
+"Algarrobo",
+"Q",
+"N",
+-71.6635,
+-33.3602
+],
+[
+"Estación Costera de Investigaciones Marinas (ECIM)",
+"El Tabo",
+"Q",
+"R",
+-71.6339,
+-33.5017
+],
+[
+"Estación de Ferrocarriles de Cartagena",
+"Cartagena",
+"Q",
+"N",
+-71.6125,
+-33.5522
+],
+[
+"Grúa 82",
+"San Antonio",
+"Q",
+"N",
+-71.6135,
+-33.5875
+],
+[
+"Iglesia de La Candelaria",
+"Algarrobo",
+"Q",
+"N",
+-71.6629,
+-33.3597
+],
+[
+"Islote o Peñón de Peñablanca",
+"Algarrobo",
+"S",
+"R",
+-71.6947,
+-33.3648
+],
+[
+"Islote Pájaros Niños",
+"Algarrobo",
+"S",
+"R",
+-71.6876,
+-33.36
+],
+[
+"Llo-Lleo",
+"San Antonio",
+"Q",
+"N",
+-71.6103,
+-33.6126
+],
+[
+"Lo Gallardo y San Juan",
+"San Antonio",
+"Q",
+"R",
+-71.5981,
+-33.6301
+],
+[
+"Malvilla",
+"San Antonio",
+"Q",
+"R",
+-71.5276,
+-33.5873
+],
+[
+"Mirador Punta del Lacho",
+"El Tabo",
+"S",
+"N",
+-71.6349,
+-33.5016
+],
+[
+"Museo de Historia Natural e Histórico de San Antonio",
+"San Antonio",
+"Q",
+"R",
+-71.6146,
+-33.602
+],
+[
+"Playa Chépica",
+"El Tabo",
+"S",
+"R",
+-71.6571,
+-33.4628
+],
+[
+"Playa de Mirasol",
+"Algarrobo",
+"S",
+"N",
+-71.6507,
+-33.3258
+],
+[
+"Playa de Tunquén",
+"Algarrobo",
+"S",
+"N",
+-71.6571,
+-33.2837
+],
+[
+"Playa El Caleuche",
+"El Tabo",
+"S",
+"N",
+-71.6617,
+-33.4596
+],
+[
+"Playa El Canelillo",
+"Algarrobo",
+"S",
+"N",
+-71.687,
+-33.3663
+],
+[
+"Playa El Canelo",
+"Algarrobo",
+"S",
+"N",
+-71.6887,
+-33.3677
+],
+[
+"Playa El Pejerrey",
+"Algarrobo",
+"S",
+"N",
+-71.6693,
+-33.3604
+],
+[
+"Playa La Castilla",
+"El Tabo",
+"S",
+"R",
+-71.6753,
+-33.4518
+],
+[
+"Playa Larga de Santo Domingo",
+"Santo Domingo",
+"S",
+"N",
+-71.6352,
+-33.6426
+],
+[
+"Playa Las Cadenas de Algarrobo",
+"Algarrobo",
+"S",
+"R",
+-71.6651,
+-33.3603
+],
+[
+"Playa Los Muermos",
+"El Tabo",
+"S",
+"R",
+-71.6503,
+-33.4703
+],
+[
+"Playa San Carlos",
+"El Tabo",
+"S",
+"R",
+-71.6088,
+-33.5179
+],
+[
+"Playas Blancas",
+"El Tabo",
+"S",
+"N",
+-71.6168,
+-33.5058
+],
+[
+"Puerto San Antonio",
+"San Antonio",
+"Q",
+"N",
+-71.6155,
+-33.5886
+],
+[
+"Punta de Tralca",
+"El Quisco",
+"S",
+"N",
+-71.7015,
+-33.4254
+],
+[
+"Rada El Algarrobo",
+"Algarrobo",
+"S",
+"R",
+-71.6504,
+-33.3301
+],
+[
+"Reserva Nacional El Yali",
+"Santo Domingo",
+"S",
+"N",
+-71.6948,
+-33.7579
+],
+[
+"Sector costero de Isla Negra",
+"El Quisco",
+"S",
+"I",
+-71.6829,
+-33.4412
+],
+[
+"Casino del Pacífico",
+"San Antonio",
+"Q",
+"I",
+-71.6148,
+-33.5811
+],
+[
+"Humedal de Tunquén",
+"Algarrobo",
+"S",
+"R",
+-71.6575,
+-33.2772
+],
+[
+"Humedal Río Maipo",
+"Santo Domingo",
+"S",
+"L",
+-71.6266,
+-33.6215
+],
+[
+"Viña Ventisquero, viñedo Las Terrazas",
+"San Antonio",
+"Q",
+"N",
+-71.45,
+-33.613
+],
+[
+"Barrio Bellavista",
+"Providencia",
+"Q",
+"N",
+-70.635,
+-33.4342
+],
+[
+"Barrio Patronato",
+"Recoleta",
+"Q",
+"R",
+-70.6476,
+-33.4314
+],
+[
+"Barrio Providencia",
+"Providencia",
+"Q",
+"R",
+-70.611,
+-33.4238
+],
+[
+"Barrio Santa Lucía, Mulato Gil de Castro y Parque Forestal",
+"Santiago",
+"Q",
+"N",
+-70.6409,
+-33.4376
+],
+[
+"Barrio Suecia",
+"Providencia",
+"Q",
+"R",
+-70.6081,
+-33.4207
+],
+[
+"Borde Río",
+"Vitacura",
+"Q",
+"N",
+-70.5796,
+-33.3817
+],
+[
+"Calle Viña del Mar",
+"Providencia",
+"Q",
+"R",
+-70.6335,
+-33.4405
+],
+[
+"Casa de Pablo Neruda La Chascona",
+"Providencia",
+"Q",
+"I",
+-70.6344,
+-33.4313
+],
+[
+"Casa de Santo Domingo 627",
+"Santiago",
+"Q",
+"L",
+-70.6464,
+-33.4357
+],
+[
+"Casa del Pilar de Esquina",
+"Recoleta",
+"Q",
+"L",
+-70.6474,
+-33.4312
+],
+[
+"Casa Lo Contador",
+"Providencia",
+"Q",
+"L",
+-70.618,
+-33.4198
+],
+[
+"Casas del Fundo San Miguel",
+"El Monte",
+"Q",
+"N",
+-70.9761,
+-33.6774
+],
+[
+"Centro Arte Alameda",
+"Santiago",
+"Q",
+"R",
+-70.6372,
+-33.4377
+],
+[
+"Centro Cultural Montecarmelo",
+"Providencia",
+"Q",
+"L",
+-70.6282,
+-33.4306
+],
+[
+"Edificio Sede del Colegio de Enfermeras de Chile",
+"Santiago",
+"Q",
+"L",
+-70.6459,
+-33.4363
+],
+[
+"El Arrayán",
+"Lo Barnechea",
+"S",
+"L",
+-70.4728,
+-33.3618
+],
+[
+"Embajada de la República Argentina",
+"Santiago",
+"Q",
+"N",
+-70.635,
+-33.4385
+],
+[
+"Estación Mapocho",
+"Independencia",
+"Q",
+"N",
+-70.6536,
+-33.4323
+],
+[
+"Iglesia de El Monte",
+"El Monte",
+"Q",
+"N",
+-70.986,
+-33.6825
+],
+[
+"Iglesia de la Veracruz",
+"Santiago",
+"Q",
+"N",
+-70.6412,
+-33.4387
+],
+[
+"Iglesia de San Pedro",
+"Santiago",
+"Q",
+"N",
+-70.6475,
+-33.4353
+],
+[
+"Iglesia de Santo Domingo",
+"Santiago",
+"Q",
+"N",
+-70.6503,
+-33.4356
+],
+[
+"Iglesia Epifanía del Señor",
+"Providencia",
+"Q",
+"L",
+-70.6293,
+-33.4318
+],
+[
+"Iglesia Santa Filomena",
+"Recoleta",
+"Q",
+"N",
+-70.6435,
+-33.4298
+],
+[
+"Iglesia y Convento Buen Pastor",
+"Independencia",
+"Q",
+"L",
+-70.6603,
+-33.4265
+],
+[
+"Iglesia y Convento de la Recoleta Franciscana",
+"Recoleta",
+"Q",
+"N",
+-70.6478,
+-33.4308
+],
+[
+"Monasterio del Carmen Bajo de San Rafael",
+"Independencia",
+"Q",
+"L",
+-70.6533,
+-33.4293
+],
+[
+"Antiguo Edificio del Instituto de Higiene",
+"Independencia",
+"Q",
+"L",
+-70.6535,
+-33.4312
+],
+[
+"La Piojera",
+"Santiago",
+"Q",
+"R",
+-70.6522,
+-33.4335
+],
+[
+"Mercado Central de Santiago",
+"Santiago",
+"Q",
+"N",
+-70.651,
+-33.4337
+],
+[
+"Multiespacio Ladrón de Bicicletas",
+"Providencia",
+"Q",
+"R",
+-70.6352,
+-33.4348
+],
+[
+"Municipalidad de Santiago",
+"Santiago",
+"Q",
+"N",
+-70.65,
+-33.4371
+],
+[
+"Mural de Pedro Lira",
+"Providencia",
+"Q",
+"L",
+-70.6061,
+-33.4203
+],
+[
+"Museo Arqueológico de Santiago",
+"Santiago",
+"Q",
+"R",
+-70.641,
+-33.4383
+],
+[
+"Museo de Artes Visuales",
+"Santiago",
+"Q",
+"R",
+-70.641,
+-33.4377
+],
+[
+"Museo Fray Andresito",
+"Recoleta",
+"Q",
+"L",
+-70.6477,
+-33.4308
+],
+[
+"Museo Nacional de Bellas Artes",
+"Santiago",
+"Q",
+"N",
+-70.6433,
+-33.4354
+],
+[
+"Palacio Bruna",
+"Santiago",
+"Q",
+"N",
+-70.6392,
+-33.437
+],
+[
+"Palacio Schacht",
+"Providencia",
+"Q",
+"L",
+-70.6121,
+-33.4248
+],
+[
+"Parque Balmaceda",
+"Providencia",
+"S",
+"L",
+-70.6285,
+-33.4344
+],
+[
+"Parque Bustamante",
+"Providencia",
+"S",
+"L",
+-70.6322,
+-33.4402
+],
+[
+"Parque de las Esculturas",
+"Providencia",
+"S",
+"R",
+-70.6182,
+-33.422
+],
+[
+"Parque Forestal",
+"Santiago",
+"S",
+"R",
+-70.6458,
+-33.4342
+],
+[
+"Pasajes del Barrio Yungay",
+"Santiago",
+"Q",
+"L",
+-70.6746,
+-33.4291
+],
+[
+"Plaza Mulato Gil de Castro",
+"Santiago",
+"Q",
+"N",
+-70.6409,
+-33.4376
+],
+[
+"Posada del Corregidor",
+"Santiago",
+"Q",
+"N",
+-70.648,
+-33.4347
+],
+[
+"Sede del Colegio de Arquitectos de Chile",
+"Santiago",
+"Q",
+"N",
+-70.6368,
+-33.4376
+],
+[
+"Café Concert El Cachafaz",
+"Providencia",
+"Q",
+"R",
+-70.6336,
+-33.4344
+],
+[
+"Teatro del Puente",
+"Providencia",
+"Q",
+"N",
+-70.634,
+-33.4345
+],
+[
+"Teatro Ictus",
+"Santiago",
+"Q",
+"N",
+-70.6419,
+-33.4374
+],
+[
+"Teatro La Memoria",
+"Providencia",
+"Q",
+"N",
+-70.633,
+-33.4342
+],
+[
+"Teatro Lastarria 90",
+"Santiago",
+"Q",
+"N",
+-70.6416,
+-33.439
+],
+[
+"Teatro Mori Bellavista",
+"Providencia",
+"Q",
+"N",
+-70.6346,
+-33.4346
+],
+[
+"Teatro San Ginés",
+"Providencia",
+"Q",
+"N",
+-70.6325,
+-33.4341
+],
+[
+"Viña Doña Javiera",
+"El Monte",
+"Q",
+"I",
+-70.9698,
+-33.6739
+],
+[
+"Sky Costanera",
+"Providencia",
+"Q",
+"I",
+-70.6068,
+-33.4169
+],
+[
+"Parque Bicentenario Vitacura",
+"Vitacura",
+"S",
+"R",
+-70.6022,
+-33.3974
+],
+[
+"Barrio Lastarria",
+"Santiago",
+"Q",
+"I",
+-70.6411,
+-33.4382
+],
+[
+"Caleta Matanzas",
+"Navidad",
+"S",
+"N",
+-71.8794,
+-33.9626
+],
+[
+"Estuario Río Rapel",
+"Navidad",
+"S",
+"N",
+-71.8333,
+-33.9099
+],
+[
+"Islote de Pupuya",
+"Navidad",
+"S",
+"R",
+-71.8947,
+-33.9729
+],
+[
+"Laguna El Culenar",
+"Navidad",
+"S",
+"L",
+-71.821,
+-33.9136
+],
+[
+"Playa La Boca",
+"Navidad",
+"S",
+"R",
+-71.849,
+-33.9265
+],
+[
+"Playa Las Brisas",
+"Navidad",
+"S",
+"R",
+-71.8494,
+-33.9384
+],
+[
+"Playa Las Vegas de Pupuya",
+"Navidad",
+"S",
+"R",
+-71.882,
+-33.972
+],
+[
+"Playa Matanzas",
+"Navidad",
+"S",
+"N",
+-71.8837,
+-33.9674
+],
+[
+"Bosque de Calabacillo",
+"Navidad",
+"S",
+"N",
+-71.8605,
+-33.9436
+],
+[
+"Playa Puertecillo",
+"Navidad",
+"S",
+"R",
+-71.9412,
+-34.0656
+]
+]
+}
