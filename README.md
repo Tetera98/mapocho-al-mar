@@ -1,8 +1,10 @@
 # Mapocho al Mar
 
+> **Este repositorio ya no se actualiza.** El mapa vigente está en https://thehiddenchile.github.io/Proyectos/mapocho-al-mar/ y su código, en https://github.com/TheHiddenChile/Proyectos. Lo que sigue describe la versión del 29 de diciembre de 2026.
+
 Observatorio ciudadano en 3D del derrame de la mina Los Bronces (Chile, 2026): del globo terráqueo a la cuenca, y del Mapocho al Pacífico, comuna por comuna y día a día.
 
-**Ver el mapa:** https://tetera98.github.io/mapocho-al-mar/
+**Ver el mapa:** https://thehiddenchile.github.io/Proyectos/mapocho-al-mar/
 
 Un aporte de The Hidden Chile SpA, creado por [José Miguel Aránguiz Cádiz](https://github.com/Tetera98). No representa a ninguna universidad ni organismo público. No es una fuente oficial ni reemplaza los avisos de las autoridades de salud.
 
